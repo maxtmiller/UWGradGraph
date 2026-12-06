@@ -250,6 +250,9 @@ function uniqueCodes(codes: string[]): string[] {
 
 function cleanRequirementText(text: string): string {
   return text
+    .replace(/\b1\s+of\b/gi, "one of")
+    .replace(/\b[Oo]ne\s+(?=[A-Z]{2,8}\s*\d{3})/g, "one of ")
+    .replace(/\b([A-Z]{2,8})(\d{3})/g, "$1 $2")
     .replace(/\(minimum\s+\d+%?\)/gi, "")
     .replace(/\bwith\s+a\s+grade\s+of\s+at\s+least\s+\d+%?/gi, "")
     .replace(/\bwith\s+a\s+minimum\s+grade\s+of\s+\d+%?/gi, "")
@@ -334,27 +337,22 @@ function splitTopLevel(text: string, separator: "and" | "or" | "semicolon" | "co
 
 function codesFromText(text: string): string[] {
   const codes: string[] = [];
-  let lastSubject = "";
-  const re = /\b(?:([A-Z]{2,8})\s*)?(\d{3}[A-Z]?)(?:((?:\/\d{3}[A-Z]?)+))?\b/g;
+  let subjects: string[] = [];
+  // Subjects can be cross-listed, e.g. "GDS/GEOG 387"
+  const re = /\b(?:((?:[A-Z]{2,8}\s*\/\s*)*[A-Z]{2,8})\s*)?(\d{3}[A-Z]?)(?:((?:\/\d{3}[A-Z]?)+))?\b/g;
   let m: RegExpExecArray | null;
 
   while ((m = re.exec(text)) !== null) {
-    const subject = m[1] ?? lastSubject;
-    if (!subject) continue;
-    lastSubject = subject;
+    if (m[1]) subjects = m[1].split("/").map(s => s.trim());
+    if (subjects.length === 0) continue;
     const rest = m[3];
     const segs = rest ? rest.split("/").filter(Boolean).filter(s => /^\d{3}[A-Z]?$/.test(s)) : [];
-    // If the last slash segment has a letter suffix (e.g. 240L), propagate it to the unsuffixed base too
+    // "140/240L" means 140L or 240L, but "240/240E" means 240 or 240E
     const lastSeg = segs[segs.length - 1];
     const suffixMatch = lastSeg?.match(/^(\d{3})([A-Z])$/);
-    const baseSuffix = suffixMatch && !/[A-Z]$/.test(m[2]) ? suffixMatch[2] : "";
-    if (baseSuffix) {
-      codes.push(`${subject} ${m[2]}${baseSuffix}`);
-    } else {
-      codes.push(`${subject} ${m[2]}`);
-    }
-    for (const seg of segs) {
-      codes.push(`${subject} ${seg}`);
+    const baseSuffix = suffixMatch && suffixMatch[1] !== m[2] && !/[A-Z]$/.test(m[2]) ? suffixMatch[2] : "";
+    for (const number of [`${m[2]}${baseSuffix}`, ...segs]) {
+      for (const subject of subjects) codes.push(`${subject} ${number}`);
     }
   }
 
