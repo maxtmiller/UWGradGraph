@@ -1164,7 +1164,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the concepts concerning the behaviour of individuals and groups in organizations. Topics may include motivation, influence, communication, diversity, goal-setting and incentive compensation, culture and ethical systems, and decision-making.",
     prereqs: [],
-    antireqs: ["MSCI 211", "PSYCH 238"],
+    antireqs: ["MSE 211", "MSCI 211", "PSYCH 238"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -1828,7 +1828,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course focuses on understanding and applying concepts concerning the behaviour of individuals and groups in organizations. Topics may include performance management, organizational commitment, collaboration, motivation, communication, decision making, culture, and ethical systems.",
     prereqs: [],
-    antireqs: ["AFM 280", "MSCI 211", "PSYCH 238"],
+    antireqs: ["AFM 280", "MSE 211", "MSCI 211", "PSYCH 238"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -2041,7 +2041,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "First order ordinary differential equations. Applications to continuous compounding and the dynamics of supply and demand. Higher order linear ordinary differential equations. Systems of linear ordinary differential equations. Introduction to linear partial differential equations. The Fourier Transform and the diffusion equation. Discussion of the Black-Scholes partial differential equations, and solutions thereof.",
     prereqs: [
-      { type: "OR", reqs: ["AFM 272", "ACTSC 291", "ACTSC 371", "ACTSC 372", "ECON 371", "BUS 393W"] }
+      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["MATH 106", "MATH 136", "MATH 146"] }, { type: "AND", reqs: ["MATH 237"] }] }, { type: "AND", reqs: ["MATH 247"] }] }, { type: "OR", reqs: ["AFM 272", "ACTSC 291", "ACTSC 371", "ACTSC 372", "ECON 371", "BUS 393W"] }] }
     ],
     antireqs: ["AMATH 250", "AMATH 251", "AMATH 353", "CIVE 222", "ENVE 223", "MATH 211", "ECE 205", "MATH 218", "MATH 228", "ME 203", "PHYS 364", "SYDE 211"],
     tags: [],
@@ -3058,7 +3058,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "Testing is an integral, but often overlooked, component of language teaching and learning. This course explores the principles of language testing and applies them to classroom and high stakes proficiency tests such as the Test of English as a Foreign Language (TOEFL). The systemic implications of testing will be considered.",
     prereqs: [
-      { type: "OR", reqs: ["APPLS 205R", "APPLS 304R", "GER 301"] }
+      { type: "OR", reqs: ["APPLS 205R", "APPLS 304R", "APPLS 301", "GER 301"] }
     ],
     antireqs: [],
     tags: [],
@@ -3860,7 +3860,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A basic course in social statistics for Faculty of Arts students. Introduces descriptive statistics (measures of central tendency, dispersion, cross-tabular analysis) and inferential statistics (sampling, statistical significance, hypothesis testing, test assumptions). Covers a range of statistical techniques including t-tests, one-way ANOVA, Chi square, and bivariate correlation/regression.",
     prereqs: [],
-    antireqs: ["ECON 221", "ENVS 278", "GBDA 205", "HLTH 204", "KIN 232", "LS 280", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SMF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
+    antireqs: ["ECON 221", "ENVS 278", "GBDA 205", "HLTH 204", "KIN 232", "LS 280", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SRF 230", "SMF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -4929,7 +4929,8 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will introduce students to the diversity of freshwater organisms and their habitats. Emphasis will be placed on sampling techniques, taxonomic identification, life histories, and adaptations to aquatic environments. The course will introduce students to the use of aquatic organisms in environmental impact and biodiversity assessments. Students must be prepared to work outdoors in potentially inclement weather.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["BIOL 110"] }, { type: "AND", reqs: ["BIOL 165"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["BIOL 110"] }, { type: "AND", reqs: ["BIOL 165"] }] },
+      { type: "OR", reqs: [{ type: "AND", reqs: ["BIOL 150"] }, { type: "AND", reqs: ["BIOL 251"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -5152,7 +5153,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An overview of the origin of life, how it evolved and diversified, modern principles of paleontology with particular emphasis on analytical tools to interpret ancient life forms. Patterns, processes of evolution, and paleoecology of key groups of microfossils, invertebrates, plants, vertebrates, and their trace fossils.",
     prereqs: [
-      { type: "OR", reqs: ["EARTH 121", "GEOE 153", "BIOL 359"] }
+      { type: "OR", reqs: ["EARTH 121", "CIVE 153", "ENVE 153", "GEOE 153", "BIOL 359"] }
     ],
     antireqs: [],
     tags: [],
@@ -6354,7 +6355,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Fundamentals of probability and statistics, and applications to biomedical engineering. Random variables and statistical distributions, statistical estimation, hypothesis testing, regression, and experiment design considerations. Statistical analysis computing tool, such as R, will be introduced with applications to biomedical experiments, biomedical imaging data, and clinical trials.",
     prereqs: [],
-    antireqs: ["BIOL 361", "CHE 220", "CIVE 224", "ENVE 224", "MSCI 252", "ME 202", "MTE 201", "NE 215", "PSYCH 292", "STAT 202", "STAT 206", "STAT 211", "SYDE 212"],
+    antireqs: ["BIOL 361", "CHE 220", "CIVE 224", "ENVE 224", "MSE 252", "MSCI 252", "ME 202", "MTE 201", "NE 215", "PSYCH 292", "STAT 202", "STAT 206", "STAT 211", "SYDE 212"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -6836,7 +6837,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "Taught at Wilfrid Laurier University. Refer to WLU Undergraduate Calendar for course description.",
     prereqs: [
       { type: "AND", reqs: ["BUS 121W"] },
-      { type: "AND", reqs: [{ type: "AND", reqs: ["AFM 131"] }, { type: "AND", reqs: ["BUS 111W"] }] },
+      { type: "OR", reqs: ["AFM 131", "BUS 111W"] },
       { type: "AND", reqs: ["AFM 101", "BUS 127W", "AFM 102", "BUS 247W", "AFM 123", "BUS 237W"] }
     ],
     antireqs: ["ACTSC 371", "ACTSC 372", "AFM 271", "AFM 273", "AFM 274", "AFM 371", "ACTSC 291", "AFM 272", "AFM 275", "AFM 372", "ACTSC 391", "BUS 283W", "BUS 393W", "ECON 371"],
@@ -6929,7 +6930,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["AFM 131", "ARBUS 101", "BUS 111W"] }
     ],
-    antireqs: ["BUS 229W", "MGMT 344", "ARBUS 302", "MGMT 244"],
+    antireqs: ["BUS 229W", "ECON 344", "MGMT 344", "ARBUS 302", "MGMT 244"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -7046,7 +7047,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["AFM 131", "ARBUS 101", "BUS 111W"] }
     ],
-    antireqs: ["BUS 229W", "MGMT 344", "ARBUS 302", "MGMT 244"],
+    antireqs: ["BUS 229W", "ECON 344", "MGMT 344", "ARBUS 302", "MGMT 244"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -7100,7 +7101,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["BUS 121W"] },
       { type: "OR", reqs: ["AFM 131", "ARBUS 101", "BUS 111W"] },
-      { type: "OR", reqs: ["BUS 352W", "MGMT 344", "ARBUS 302"] }
+      { type: "OR", reqs: ["BUS 352W", "ECON 344", "MGMT 344", "ARBUS 302"] }
     ],
     antireqs: [],
     tags: [],
@@ -7512,7 +7513,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: [{ type: "AND", reqs: ["BUS 393W"] }, { type: "AND", reqs: [{ type: "AND", reqs: ["ACTSC 372", "AFM 101"] }, { type: "OR", reqs: ["BUS 127W", "BUS 227W"] }] }] }
     ],
-    antireqs: ["STAT 446", "AFM 322", "AFM 474", "ECON 372"],
+    antireqs: ["ACTSC 446", "STAT 446", "AFM 322", "AFM 474", "ECON 372"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -7655,7 +7656,7 @@ export const RAW_COURSES: RawCourse[] = [
       { type: "OR", reqs: ["ACTSC 371", "BUS 283W", "BUS 383W", "ECON 371"] },
       { type: "OR", reqs: ["AFM 101", "BUS 127W", "BUS 227W"] }
     ],
-    antireqs: ["BUS 311W", "MTHEL 400"],
+    antireqs: ["BUS 311W", "COMM 400", "MTHEL 400"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -8000,7 +8001,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["BUS 121W"] },
       { type: "OR", reqs: ["AFM 131", "ARBUS 101", "BUS 111W"] },
-      { type: "OR", reqs: ["BUS 352W", "MGMT 344", "ARBUS 302"] }
+      { type: "OR", reqs: ["BUS 352W", "ECON 344", "MGMT 344", "ARBUS 302"] }
     ],
     antireqs: [],
     tags: [],
@@ -10856,7 +10857,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "This course introduces the concept of sustainability and how it applies to decision-making in civil engineering. The course begins by defining sustainability, both practically and technically, and describing the concepts of systems, and systems interactions. Quantitative methods and measures of effectiveness are derived and applied to components of sustainability; air quality, water quality, energy, transportation and solid waste. Economic concepts and their applicability to sustainability are described for both developed and developing countries.",
     prereqs: [
       { type: "OR", reqs: [{ type: "AND", reqs: ["CIVE 224"] }, { type: "AND", reqs: ["GEOE 224"] }] },
-      { type: "AND", reqs: ["ENVE 392"] }
+      { type: "OR", reqs: ["AE 392", "CIVE 392", "GEOE 392", "ENVE 392"] }
     ],
     antireqs: [],
     tags: [],
@@ -12184,7 +12185,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the modern theory of convex programming, its extensions and applications. Structure of convex sets, separation and support, subgradient calculus for convex functions, Fenchel conjugacy and duality, Lagrange multipliers. Ellipsoid method for convex optimization.",
     prereqs: [
-      { type: "OR", reqs: ["PMATH 331", "PMATH 333", "PMATH 351"] },
+      { type: "OR", reqs: ["AMATH 331", "PMATH 331", "PMATH 333", "PMATH 351"] },
       { type: "OR", reqs: ["CO 255", "CO 365", "CO 367"] }
     ],
     antireqs: [],
@@ -12211,7 +12212,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Optimization over convex sets described as the intersection of the set of symmetric, positive semidefinite matrices with affine spaces. Formulations of problems from combinatorial optimization, graph theory, number theory, probability and statistics, engineering design, and control theory. Theoretical and practical consequences of these formulations. Duality theory and algorithms.",
     prereqs: [
-      { type: "OR", reqs: ["PMATH 331", "PMATH 333", "PMATH 351"] },
+      { type: "OR", reqs: ["AMATH 331", "PMATH 331", "PMATH 333", "PMATH 351"] },
       { type: "OR", reqs: ["CO 255", "CO 365", "CO 367"] },
       { type: "OR", reqs: [{ type: "AND", reqs: ["MATH 239"] }, { type: "AND", reqs: ["MATH 249"] }] }
     ],
@@ -12304,7 +12305,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Intelligence is the capacity to learn, understand, reason, act, and manage other mental functions. Students will learn to systematically compare intelligence as it operates in computers, humans, and other animals. Students will engage with general questions about the nature and kinds of intelligence as well as examine how intelligence is realized in computers and animals. Through an examination of both standard measures of intelligence and less orthodox characterizations of the concept of intelligence, students will develop a broad understanding of cognition and its application within and outside of the biological realm.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 256"] }
+      { type: "OR", reqs: ["PHIL 256", "PSYCH 256"] }
     ],
     antireqs: [],
     tags: [],
@@ -12617,7 +12618,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Theory and practice of interviewing. A workshop course which teaches theory, design, and presentation of interviews. Videotaping student exercises will enhance interview design and delivery, as well as listening and critical skills.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "AND", reqs: ["EMLS 101R"] }, { type: "AND", reqs: ["EMLS 102R"] }, { type: "AND", reqs: ["EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "OR", reqs: ["EMLS 101", "EMLS 101R"] }, { type: "OR", reqs: ["EMLS 102", "EMLS 102R"] }, { type: "OR", reqs: ["EMLS 129", "EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -12643,7 +12644,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A workshop course in leadership combining theoretical and experiential perspectives. Students will develop and apply knowledge, skills, and attitudes necessary to be effective and perceptive communicators in a leadership position.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "AND", reqs: ["EMLS 101R"] }, { type: "AND", reqs: ["EMLS 102R"] }, { type: "AND", reqs: ["EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "OR", reqs: ["EMLS 101", "EMLS 101R"] }, { type: "OR", reqs: ["EMLS 102", "EMLS 102R"] }, { type: "OR", reqs: ["EMLS 129", "EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -12656,7 +12657,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course introduces a theoretical framework for understanding the nature and significance of public communication. Strategies and techniques typically employed in political and commercial contexts are examined.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["COMMST 101"] }, { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "AND", reqs: ["EMLS 101R"] }, { type: "AND", reqs: ["EMLS 102R"] }, { type: "AND", reqs: ["EMLS 129R"] }, { type: "AND", reqs: ["ENGL 129R"] }] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["COMMST 101"] }, { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "OR", reqs: ["EMLS 101", "EMLS 101R"] }, { type: "OR", reqs: ["EMLS 102", "EMLS 102R"] }, { type: "OR", reqs: ["EMLS 129", "EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] }] }
     ],
     antireqs: [],
     tags: [],
@@ -13131,7 +13132,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["CS 105"] }
     ],
-    antireqs: ["BME 121", "CS 115", "CS 135", "CS 137", "CS 145", "CIVE 121", "ECE 150", "MSCI 121", "MTE 121", "NE 111", "SYDE 121"],
+    antireqs: ["BME 121", "CS 115", "CS 135", "CS 137", "CS 145", "CIVE 121", "ECE 150", "MSE 121", "MSCI 121", "MTE 121", "NE 111", "SYDE 121"],
     tags: [],
     majors: ["any"],
     exclMajors: ["math"],
@@ -13143,7 +13144,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduction to basic imperative programming principles; programming concepts including functions, flow control, lists, arrays; numerical accuracy and efficiency; data analysis and general-purpose algorithms. Introduction to object-oriented programming concepts.",
     prereqs: [],
-    antireqs: ["CS 116", "CS 135", "CS 136", "CS 137", "CS 138", "CS 145", "CS 146", "BME 121", "CHE 120", "CIVE 121", "ECE 150", "ME 101", "MSCI 121", "MTE 121", "NE 111", "PHYS 236", "SYDE 121"],
+    antireqs: ["CS 116", "CS 135", "CS 136", "CS 137", "CS 138", "CS 145", "CS 146", "BME 121", "CHE 120", "CIVE 121", "ECE 150", "ME 101", "MSE 121", "MSCI 121", "MTE 121", "NE 111", "PHYS 236", "SYDE 121"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -13280,7 +13281,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["CS 116", "CS 136", "CS 138", "CS 146", "CS 114", "CS 115", "CS 135", "CS 145"] }
     ],
-    antireqs: ["BME 393", "CS 241E", "CS 251E", "SYDE 192"],
+    antireqs: ["BME 393", "CS 241", "CS 241E", "CS 251", "CS 251E", "SYDE 192"],
     tags: [],
     majors: ["any"],
     exclMajors: ["cs", "ds", "se"],
@@ -13308,7 +13309,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["CS 116", "CS 136", "CS 138", "CS 146", "CS 114", "CS 115", "CS 135"] }
     ],
-    antireqs: ["BME 122", "CS 240E", "ECE 250", "MSE 240", "MTE 140", "SYDE 223"],
+    antireqs: ["BME 122", "CS 240", "CS 240E", "ECE 250", "MSE 240", "MTE 140", "SYDE 223"],
     tags: [],
     majors: ["any"],
     exclMajors: ["cs", "ds", "se"],
@@ -13320,7 +13321,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduction to widely used and effective methods of data organization, focusing on data structures, their algorithms, and the performance of these algorithms. Specific topics include priority queues, sorting, dictionaries, data structures for text processing.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "AND", reqs: ["CS 245E"] }, { type: "AND", reqs: ["SE 212"] }] }, { type: "OR", reqs: ["CS 241E", "CS 246E", "CS 247"] }, { type: "OR", reqs: ["STAT 206", "STAT 230", "STAT 240"] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "OR", reqs: ["CS 245", "CS 245E"] }, { type: "AND", reqs: ["SE 212"] }] }, { type: "OR", reqs: ["CS 241", "CS 241E", "CS 246", "CS 246E", "CS 247"] }, { type: "OR", reqs: ["STAT 206", "STAT 230", "STAT 240"] }] }
     ],
     antireqs: ["BME 122", "CS 234", "CS 240E", "ECE 250", "MTE 140", "SYDE 223"],
     tags: [],
@@ -13347,7 +13348,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The relationship between high-level languages and the computer architecture that underlies their implementation, including basic machine architecture, assemblers, specification and translation of programming languages, linkers and loaders, block-structured languages, parameter passing mechanisms, and comparison of programming languages.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 138"] }, { type: "AND", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 136L"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["CS 136L"] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 136"] }, { type: "AND", reqs: ["CS 146"] }] }] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 138"] }, { type: "AND", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 136L"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["CS 136L"] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 136"] }, { type: "AND", reqs: ["CS 146"] }] }] }] }
     ],
     antireqs: ["CS 230", "CS 241E", "ECE 351"],
     tags: [],
@@ -13427,7 +13428,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["CS 241", "CS 241E"] }
     ],
-    antireqs: ["CS 246E", "MSE 342", "SYDE 322"],
+    antireqs: ["CS 246", "CS 246E", "MSE 342", "SYDE 322"],
     tags: [],
     majors: ["se"],
     offered: ["F", "W", "S"]
@@ -13495,7 +13496,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A user-oriented approach to the management of large collections of data. Methods used for the storage, selection, and presentation of data. Common database management systems.",
     prereqs: [
-      { type: "OR", reqs: ["CS 230", "CS 231", "CS 234", "CS 246E", "CS 330"] },
+      { type: "OR", reqs: ["CS 230", "CS 231", "CS 234", "CS 246", "CS 246E", "CS 330"] },
       { type: "AND", reqs: ["AFM 341", "CS 116", "CS 136", "CS 146"] }
     ],
     antireqs: ["CS 348", "CS 448"],
@@ -13538,7 +13539,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduction to full-stack application design and development. Students will work in project teams to design and build complete, working applications and services using standard tools. Topics include best-practices in design, development, testing, and deployment.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -13551,7 +13552,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The main objective of this course is to introduce students to fundamentals of database technology by studying databases from three viewpoints: those of the database user, the database designer, and the database administrator. It teaches the use of a database management system (DBMS) by treating it as a black box, focusing only on its functionality and its interfaces. Topics include introduction to database systems, relational database systems, database design methodology, SQL and interfaces, database application development, concept of transactions, ODBC, JDBC, database tuning, database administration, and current topics (distributed databases, data warehouses, data mining).",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 240"] }, "CS 240E"] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 240"] }, { type: "AND", reqs: ["CS 240E"] }] }
     ],
     antireqs: ["CS 338", "ECE 356"],
     tags: [],
@@ -13577,7 +13578,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the fundamentals of operating system function, design, and implementation. Topics include concurrency, synchronization, processes, threads, scheduling, memory management, file systems, device management, and security.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["CS 240E"] }, { type: "AND", reqs: ["CS 241E"] }, { type: "AND", reqs: ["CS 246E"] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 251E"] }, { type: "AND", reqs: ["ECE 222"] }] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "OR", reqs: ["CS 241", "CS 241E"] }, { type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "OR", reqs: [{ type: "OR", reqs: ["CS 251", "CS 251E"] }, { type: "AND", reqs: ["ECE 222"] }] }] }
     ],
     antireqs: ["ECE 254", "ECE 350", "MTE 241", "SE 350"],
     tags: [],
@@ -13590,7 +13591,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Models of computers including finite automata and Turing machines. Basics of formal languages with applications to the syntax of programming languages. Alternate characterizations of language classes. Proving unrecognizability. Unsolvable problems and their relevance to the semantics of programming.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["CS 240E"] }, { type: "OR", reqs: ["CS 241", "CS 241E"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["MATH 239"] }, { type: "AND", reqs: ["MATH 249"] }] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "OR", reqs: ["CS 241", "CS 241E"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["MATH 239"] }, { type: "AND", reqs: ["MATH 249"] }] }] }
     ],
     antireqs: ["CS 365"],
     tags: [],
@@ -13603,7 +13604,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Finite automata and regular expressions. Pushdown automata and context-free grammars. Turing machines and undecidability. Time and space complexity. Diagonalization and hierarchies. CS365 covers the material in CS360 at an accelerated pace plus additional topics in computational complexity.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["CS 240E"] }, { type: "OR", reqs: ["CS 241", "CS 241E"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["MATH 239"] }, { type: "AND", reqs: ["MATH 249"] }] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "OR", reqs: ["CS 241", "CS 241E"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["MATH 239"] }, { type: "AND", reqs: ["MATH 249"] }] }] }
     ],
     antireqs: ["CS 360"],
     tags: [],
@@ -13616,7 +13617,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Principles and practices of basic numerical computation as a key aspect of scientific computation. Visualization of results. Approximation by splines, fast Fourier transforms, solution of linear and nonlinear equations, differential equations, floating point number systems, error, stability. Presented in the context of specific applications to image processing, analysis of data, scientific modelling.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "OR", reqs: ["MATH 118", "MATH 119", "MATH 128", "MATH 138", "MATH 148"] }, { type: "OR", reqs: ["MATH 106", "MATH 114", "MATH 115", "MATH 136", "MATH 146"] }, { type: "OR", reqs: ["CS 231", "CS 234", "CS 241E", "CS 246E"] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: ["MATH 118", "MATH 119", "MATH 128", "MATH 138", "MATH 148"] }, { type: "OR", reqs: ["MATH 106", "MATH 114", "MATH 115", "MATH 136", "MATH 146"] }, { type: "OR", reqs: ["CS 231", "CS 234", "CS 241", "CS 241E", "CS 246", "CS 246E"] }] }
     ],
     antireqs: ["AMATH 242", "CS 371", "CS 335", "CIVE 121", "ECE 204", "MTE 204"],
     tags: [],
@@ -13659,7 +13660,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "See the Course Offerings List for topics available.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["CS 240E"] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }] }
     ],
     antireqs: [],
     tags: [],
@@ -13672,7 +13673,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Reading course as announced by the School.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["CS 240E"] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }] }
     ],
     antireqs: [],
     tags: [],
@@ -13712,7 +13713,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to networks, protocols, and distributed systems. Layered models, resource management, naming, addressing and routing, reliable communication, security, and higher-level services.",
     prereqs: [
-      { type: "OR", reqs: ["CS 230", "CS 241E", "CS 246E", "CS 251E"] }
+      { type: "OR", reqs: ["CS 230", "CS 241", "CS 241E", "CS 246", "CS 246E", "CS 251", "CS 251E"] }
     ],
     antireqs: ["CS 454", "CS 456", "ECE 454"],
     tags: [],
@@ -13806,7 +13807,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the fundamental theories, methods, and research in the design and evaluation of novel computational artifacts designed to meet real-world human needs.",
     prereqs: [
-      { type: "OR", reqs: ["CS 240E", "CS 241E"] }
+      { type: "OR", reqs: ["CS 240", "CS 240E", "CS 241E"] }
     ],
     antireqs: ["SYDE 548"],
     tags: [],
@@ -13819,7 +13820,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The course is intended to provide the student with an appreciation of modern computer design and its relation to system architecture, compiler technology, and operating system functionality. The course places an emphasis on design based on the measurement of performance and its dependency on parallelism, efficiency, latency, and resource utilization.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "AND", reqs: ["CS 245E"] }, { type: "AND", reqs: ["SE 212"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 350"] }, { type: "AND", reqs: ["SE 350"] }] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "OR", reqs: ["CS 245", "CS 245E"] }, { type: "AND", reqs: ["SE 212"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 350"] }, { type: "AND", reqs: ["SE 350"] }] }] }
     ],
     antireqs: ["ECE 320", "ECE 429"],
     tags: [],
@@ -13897,7 +13898,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Basic techniques of system performance evaluation. Specific topics include performance modelling, discrete event simulation, verification and validation of simulation models, analysis of simulation output, analysis of single server queue and queueing networks, modelling of computer systems, networks, and other queueing or non-queueing systems.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }, { type: "OR", reqs: ["STAT 206", "STAT 231", "STAT 241"] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }, { type: "OR", reqs: ["STAT 206", "STAT 231", "STAT 241"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -14006,7 +14007,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: [{ type: "AND", reqs: ["CS 341"] }, { type: "OR", reqs: [{ type: "AND", reqs: ["STAT 206"] }, { type: "AND", reqs: ["STAT 231"] }, { type: "AND", reqs: ["STAT 241"] }] }] }
     ],
-    antireqs: ["MSCI 446"],
+    antireqs: ["MSE 446", "MSCI 446"],
     tags: [],
     majors: ["cs"],
     offered: ["F", "W", "S"]
@@ -14070,7 +14071,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the use of computers for symbolic mathematical computation, involving traditional mathematical computations such as solving linear equations (exactly), analytic differentiation and integration of functions, and analytic solution of differential equations.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 231"] }, { type: "AND", reqs: ["CS 234"] }, { type: "AND", reqs: ["CS 240E"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 231"] }, { type: "AND", reqs: ["CS 234"] }, { type: "OR", reqs: ["CS 240", "CS 240E"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -14120,7 +14121,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course is designed to consider the problems encountered by individuals, organizations and society as computer technology is adopted, with a view towards assessing possible courses of action.",
     prereqs: [
-      { type: "AND", reqs: ["CS 240E"] }
+      { type: "OR", reqs: ["CS 240", "CS 240E"] }
     ],
     antireqs: [],
     tags: [],
@@ -14741,7 +14742,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An overview of the origin of life, how it evolved and diversified, modern principles of paleontology with particular emphasis on analytical tools to interpret ancient life forms. Patterns, processes of evolution, and paleoecology of key groups of microfossils, invertebrates, plants, vertebrates, and their trace fossils.",
     prereqs: [
-      { type: "OR", reqs: ["EARTH 121", "GEOE 153", "BIOL 359"] }
+      { type: "OR", reqs: ["EARTH 121", "CIVE 153", "ENVE 153", "GEOE 153", "BIOL 359"] }
     ],
     antireqs: [],
     tags: [],
@@ -15574,7 +15575,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Analysis of linear circuits. Voltage, current, resistance, capacitance, inductance, voltage source, current source, dependent sources, Ohm's Law, Kirchhoff's Laws, nodal analysis, mesh analysis, circuit transformations, operational amplifier circuits, time response, sinusoidal steady-state response. Preparing for, conducting, and reporting of laboratory experiments.",
     prereqs: [],
-    antireqs: ["GEOE 123", "GENE 123", "ME 123", "MTE 120", "NE 140"],
+    antireqs: ["AE 123", "CIVE 123", "ENVE 123", "GEOE 123", "GENE 123", "ME 123", "MTE 120", "NE 140"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -15712,7 +15713,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["ECE 108"] }
     ],
-    antireqs: ["CS 245E", "SE 212"],
+    antireqs: ["CS 245", "CS 245E", "SE 212"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -15965,7 +15966,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "Programming paradigms, compilation, interpretation, virtual machines. Lexical analysis, regular expressions, and finite automata. Parsing, context-free grammars, and push-down automata. Semantic analysis, scope and name analysis, type checking. Intermediate representations. Control flow. Data types and storage management. Code generation.",
     prereqs: [
       { type: "OR", reqs: ["BME 122", "ECE 250", "MSE 240", "MTE 140", "SYDE 223"] },
-      { type: "OR", reqs: ["CS 245E", "ECE 208", "SE 212"] }
+      { type: "OR", reqs: ["CS 245", "CS 245E", "ECE 208", "SE 212"] }
     ],
     antireqs: [],
     tags: [],
@@ -15978,7 +15979,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Data models, file systems, database system architectures, query languages, integrity and security, database design.",
     prereqs: [
-      { type: "OR", reqs: ["BME 122", "ECE 250", "MSE 240", "MTE 140", "SYDE 223", "CS 245E", "ECE 208", "SE 212"] }
+      { type: "OR", reqs: ["BME 122", "ECE 250", "MSE 240", "MTE 140", "SYDE 223", "CS 245", "CS 245E", "ECE 208", "SE 212"] }
     ],
     antireqs: ["CS 348"],
     tags: [],
@@ -16837,7 +16838,11 @@ export const RAW_COURSES: RawCourse[] = [
     title: "Models of Choice in Competitive Markets",
     units: 0.5,
     description: "Choice lies at the heart of all economic models. This course focuses on choice by consumers and firms. It explains the notion and use of utility functions and budgets, and shows how their interaction allows economists to make predictions about behaviour. The constrained maximization techniques from ECON 211 are used extensively, and extended to situations covering uncertainty (risk) and time. Profit maximization by firms is explored.",
-    prereqs: [],
+    prereqs: [
+      { type: "OR", reqs: ["COMM 103", "ECON 100", "ECON 101", "ECON 120W", "MSE 263"] },
+      { type: "OR", reqs: ["AE 221", "CIVE 221", "GEOE 221", "ECE 206", "ECON 211", "MATH 119", "MATH 128", "MATH 138", "MATH 148", "SYDE 112"] },
+      { type: "OR", reqs: ["AFM 113", "ARTS 280", "ECON 221", "ENVS 278", "KIN 232", "LS 280", "SOC 280", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SWREN 250R", "SRF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 220", "STAT 230", "STAT 240"] }
+    ],
     antireqs: [],
     tags: [],
     majors: ["any"],
@@ -16850,7 +16855,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "This course introduces students to the analysis of inter-temporal trade-offs in macroeconomics and macroeconomic policy. Its main objective is to show how economists use economic theory to analyze the role of incentives and general equilibrium considerations in the macro-economy. Applications include national savings and investment, business cycles, and monetary and fiscal policy.",
     prereqs: [
       { type: "AND", reqs: ["ECON 391"] },
-      { type: "AND", reqs: [{ type: "OR", reqs: ["ECON 100", "COMM 103"] }, { type: "AND", reqs: ["ECON 102"] }] }
+      { type: "OR", reqs: ["ECON 100", "COMM 103", "ECON 102", "ECON 140W"] }
     ],
     antireqs: [],
     tags: [],
@@ -16876,7 +16881,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course covers the core topics needed to estimate linear models using ordinary least squares and to interpret estimates for cross-sectional data. Students will learn to interpret the coefficients of linear models for continuous and discrete regressors, to conduct reliable inference for different specifications of the error term, and to determine which model is the most suitable among the class of linear models. Students will be introduced to a statistical software package and will be required to complete regular computer-based assignments throughout the course using economic data.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["AE 224", "AFM 113"] }, { type: "AND", reqs: ["ARTS 280"] }, { type: "AND", reqs: ["CHE 220"] }, { type: "AND", reqs: ["CIVE 224"] }, { type: "AND", reqs: ["ECE 203"] }, { type: "AND", reqs: ["ECON 221"] }, { type: "AND", reqs: ["GEOE 224"] }, { type: "AND", reqs: ["SOC 280"] }, { type: "AND", reqs: ["ME 202"] }, { type: "AND", reqs: ["MSE 251"] }, { type: "AND", reqs: ["NE 215"] }, { type: "AND", reqs: ["PSCI 315"] }, { type: "AND", reqs: ["PSYCH 292"] }, { type: "AND", reqs: ["SDS 250R"] }, { type: "AND", reqs: ["SRF 230"] }, { type: "AND", reqs: ["STAT 202"] }, { type: "AND", reqs: ["STAT 206"] }, { type: "AND", reqs: ["STAT 211"] }, { type: "AND", reqs: ["STAT 220"] }, { type: "AND", reqs: ["STAT 230"] }, { type: "AND", reqs: ["STAT 240"] }, { type: "AND", reqs: ["SYDE 212"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["AE 224", "AFM 113"] }, { type: "AND", reqs: ["ARTS 280"] }, { type: "AND", reqs: ["BME 213"] }, { type: "AND", reqs: ["CHE 220"] }, { type: "AND", reqs: ["CIVE 224"] }, { type: "AND", reqs: ["ECE 203"] }, { type: "AND", reqs: ["ECON 221"] }, { type: "OR", reqs: ["ENVE 224", "GEOE 224"] }, { type: "OR", reqs: ["LS 280", "SOC 280"] }, { type: "AND", reqs: ["ME 202"] }, { type: "AND", reqs: ["MSE 251"] }, { type: "AND", reqs: ["NE 215"] }, { type: "AND", reqs: ["PSCI 315"] }, { type: "AND", reqs: ["PSYCH 292"] }, { type: "AND", reqs: ["SDS 250R"] }, { type: "AND", reqs: ["SRF 230"] }, { type: "AND", reqs: ["STAT 202"] }, { type: "AND", reqs: ["STAT 206"] }, { type: "AND", reqs: ["STAT 211"] }, { type: "AND", reqs: ["STAT 220"] }, { type: "AND", reqs: ["STAT 230"] }, { type: "AND", reqs: ["STAT 240"] }, { type: "AND", reqs: ["SYDE 212"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -16930,7 +16935,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "Methods for evaluating private and public projects; decision rules, efficiency conditions, and methods of conducting cost-benefit analysis. Application of the technique. This course assumes prior familiarity with probability, expected values, and variance.",
     prereqs: [
       { type: "OR", reqs: [{ type: "AND", reqs: ["ECON 201"] }, { type: "AND", reqs: ["ECON 290"] }] },
-      { type: "OR", reqs: ["AE 224", "AFM 113", "ARTS 280", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECON 221", "GEOE 224", "SOC 280", "NE 215", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SRF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 220", "STAT 230", "STAT 240", "SYDE 212"] }
+      { type: "OR", reqs: ["AE 224", "AFM 113", "ARTS 280", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECON 221", "ENVE 224", "GEOE 224", "LS 280", "SOC 280", "NE 215", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SRF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 220", "STAT 230", "STAT 240", "SYDE 212"] }
     ],
     antireqs: [],
     tags: [],
@@ -16969,7 +16974,10 @@ export const RAW_COURSES: RawCourse[] = [
     title: "Business Finance 1",
     units: 0.5,
     description: "The course explores decisions faced by managers of firms. In particular, decision-makers must determine which long-term real investment opportunities to exploit. Once undertaken, managers must decide how to finance the projects, for example, by debt or equity. The course develops both the conceptual framework and the tools required for these decisions. The course assumes prior familiarity with probability, expected values, and variance.",
-    prereqs: [],
+    prereqs: [
+      { type: "OR", reqs: ["COMM 103", "ECON 100", "ECON 101", "ECON 120W", "MSE 263"] },
+      { type: "OR", reqs: ["AE 224", "CIVE 224", "ENVE 224", "GEOE 224", "AFM 113", "ARTS 280", "BME 213", "CHE 220", "ECE 203", "ECON 221", "LS 280", "SOC 280", "ME 202", "MSE 251", "PSCI 314", "PSYCH 292", "SDS 250R", "SRF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 220", "STAT 230", "STAT 240", "SYDE 212"] }
+    ],
     antireqs: ["ACTSC 372", "AFM 273", "AFM 274"],
     tags: [],
     majors: ["any"],
@@ -17679,7 +17687,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course explores the principles of marketing with a focus on sustainability issues. Topics that will be explored include green consumerism; greenwashing, the incorporation of environmental considerations into successful products and services; the role of social marketing, government regulations, and other incentives related to green marketing.",
     prereqs: [],
-    antireqs: ["BUS 352W", "ENBUS 311", "ECON 344", "MGMT 244", "ARBUS 302"],
+    antireqs: ["BUS 352W", "ENBUS 311", "MGMT 344", "ECON 344", "MGMT 244", "ARBUS 302"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -19473,7 +19481,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course introduces students to oral and written communication in the fields of statistics and actuarial science. With emphasis on the public presentation of technical knowledge, the ability to give and receive constructive feedback, and communication in a collaborative environment, this course helps students develop proficiencies in critical workplace skills. This course is writing intensive and includes extensive collaborative assignments.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "AND", reqs: ["EMLS 101R"] }, { type: "AND", reqs: ["EMLS 102R"] }, { type: "AND", reqs: ["EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] },
+      { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "OR", reqs: ["EMLS 101", "EMLS 101R"] }, { type: "OR", reqs: ["EMLS 102", "EMLS 102R"] }, { type: "OR", reqs: ["EMLS 129", "EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] },
       { type: "OR", reqs: ["ACTSC 331", "STAT 331", "STAT 371"] }
     ],
     antireqs: [],
@@ -21394,7 +21402,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Agriculture has destabilized the Earth's ecosystems at the planetary scale. Socio-cultural, economic, and political dimensions also shape the sustainability and resilience of our global and local food systems. This seminar course takes a regional focus to ground our discussions of pertinent concepts, challenges, and opportunities. We will explore regional issues and initiatives linked to food security, food sovereignty, resilient agriculture and agro-ecology, the energy-water-food nexus, food policy, food supply chains, urban food systems, alternative food initiatives, sustainable diets, and food waste reduction all within the context of the case study region.",
     prereqs: [
-      { type: "AND", reqs: ["ERS 361"] }
+      { type: "OR", reqs: ["GEOG 361", "ERS 361"] }
     ],
     antireqs: [],
     tags: [],
@@ -21486,7 +21494,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This online course is an introduction to current imaging software that students use to explore contemporary topics through digital imaging. This course is taught from a fine arts perspective.",
     prereqs: [],
-    antireqs: ["GBDA 228", "GBDA 229"],
+    antireqs: ["FINE 228", "GBDA 228", "FINE 229", "GBDA 229"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -21896,7 +21904,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course hones critical analysis skills and develops research practices (by exploring artists, materials, techniques, readings, etc.) that will enhance the student's knowledge of contemporary art practice, as well as equipping students to articulate their area of interest within contemporary art. Gallery visits and artists' talks are components of this course.",
     prereqs: [
-      { type: "AND", reqs: ["VCULT 209"] }
+      { type: "OR", reqs: ["FINE 209", "VCULT 209"] }
     ],
     antireqs: [],
     tags: [],
@@ -21909,7 +21917,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This special topics course addresses a variety of themes and practices in studio art which can change from term to term.",
     prereqs: [
-      { type: "AND", reqs: ["VCULT 209"] },
+      { type: "OR", reqs: ["FINE 209", "VCULT 209"] },
       { type: "AND", reqs: ["FINE 200"] }
     ],
     antireqs: [],
@@ -21923,7 +21931,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will broaden the scope of students' ideas and techniques in two-dimensional media (including, but not limited to printmaking, drawing, collage, photography, painting). Through experimentation and individual research, students will be encouraged to take a personal approach to developing thematically connected independent works.",
     prereqs: [
-      { type: "AND", reqs: ["VCULT 209"] },
+      { type: "OR", reqs: ["FINE 209", "VCULT 209"] },
       { type: "AND", reqs: ["FINE 200"] }
     ],
     antireqs: [],
@@ -21937,7 +21945,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This advanced course exposes students to the expansive field of three-dimensional artistic expression. Students can choose to work in the areas including, but not limited to ceramics, sculpture, installation, site specific work, and kinetic sculpture. Through thematically driven prompts, individual research, and experimentation students will develop an independent body of works.",
     prereqs: [
-      { type: "AND", reqs: ["VCULT 209"] },
+      { type: "OR", reqs: ["FINE 209", "VCULT 209"] },
       { type: "AND", reqs: ["FINE 200"] }
     ],
     antireqs: [],
@@ -21951,7 +21959,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The course will expand students' engagement with interdisciplinarity across media, techniques, and practices. Working in response to thematic assignments provided by the instructor, students will create artworks in the area(s) of their choosing, including, but not limited to performance, time-based media, media art, and others. Designed to expand artistic vocabulary, the course encourages independent, experimental, and ambitious approaches to art making.",
     prereqs: [
-      { type: "AND", reqs: ["VCULT 209"] },
+      { type: "OR", reqs: ["FINE 209", "VCULT 209"] },
       { type: "AND", reqs: ["FINE 200"] }
     ],
     antireqs: [],
@@ -21965,7 +21973,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This advanced studio course is designed to support students as they pursue self-directed studio-led research. Building on previous experience in studio practice, and under the guidance of the instructor, students will be encouraged to develop independent approaches to studio practice, and to present their work through individual and group critiques.",
     prereqs: [
-      { type: "AND", reqs: ["VCULT 209"] },
+      { type: "OR", reqs: ["FINE 209", "VCULT 209"] },
       { type: "AND", reqs: ["FINE 200"] }
     ],
     antireqs: [],
@@ -22106,7 +22114,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The subject and content for this course will vary, depending on the instructor. These special topics studio courses can change from term to term.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["VCULT 319"] }, { type: "AND", reqs: ["FINE 327"] }] },
+      { type: "AND", reqs: [{ type: "OR", reqs: ["FINE 319", "VCULT 319"] }, { type: "AND", reqs: ["FINE 327"] }] },
       { type: "AND", reqs: ["FINE 300"] }
     ],
     antireqs: [],
@@ -22120,7 +22128,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This seminar course explores aspects of art theory, history, and visual culture that will assist students in situating their work within contemporary art practice.",
     prereqs: [
-      { type: "AND", reqs: ["VCULT 319"] }
+      { type: "OR", reqs: ["FINE 319", "VCULT 319"] }
     ],
     antireqs: [],
     tags: [],
@@ -22133,7 +22141,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This thesis course involves an intensive exploration and development of individual studio research through practice and experimentation, resulting in the production of a significant body of work. Students will be guided by the work of relevant artists and theorists. In addition to embedded professional practice, an important part of the culminating year is critiques by other faculty members, graduate students, visiting artists, and fellow students.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["VCULT 319"] }, { type: "AND", reqs: ["FINE 327"] }] },
+      { type: "AND", reqs: [{ type: "OR", reqs: ["FINE 319", "VCULT 319"] }, { type: "AND", reqs: ["FINE 327"] }] },
       { type: "AND", reqs: ["FINE 300"] }
     ],
     antireqs: [],
@@ -22147,7 +22155,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This thesis course will continue to guide students in the development of their individual studio research as they work towards completion of a significant body of work supported and complemented by appropriate documentation. In addition to embedded professional practice, an important part of the culminating year is critiques by other faculty members, graduate students, visiting artists, and fellow students.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["VCULT 319"] }, { type: "AND", reqs: ["FINE 327"] }] },
+      { type: "AND", reqs: [{ type: "OR", reqs: ["FINE 319", "VCULT 319"] }, { type: "AND", reqs: ["FINE 327"] }] },
       { type: "AND", reqs: ["FINE 300"] }
     ],
     antireqs: [],
@@ -22838,7 +22846,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course introduces students to quantitative data analysis, covering basic descriptive statistical techniques and procedures, and inferential statistics.",
     prereqs: [],
-    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "KIN 232", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SMF 230", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
+    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "KIN 232", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SRF 230", "SMF 230", "SOC 280", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -23143,7 +23151,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Remote sensing of the Earth's systems (atmosphere, land, and oceans) is introduced. The course covers the principles, physics, sensor technology, processing, and applications of remote sensing in the electromagnetic spectrum.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["GEOG 181"] }, { type: "AND", reqs: ["GEOG 187"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["GDS 181", "GEOG 181"] }, { type: "OR", reqs: ["GDS 187", "GEOG 187"] }] }
     ],
     antireqs: ["GEOG 271"],
     tags: [],
@@ -23156,7 +23164,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduction to the fundamental concepts and use of Geographic Information Systems (GIS). Students learn about the nature of geographic information and how to store, manipulate and analyze spatial data in a range of application areas. Students will learn underlying theory in lectures and gain a working knowledge of GIS software in lab sessions.",
     prereqs: [
-      { type: "OR", reqs: ["GEOG 181", "GEOG 187"] }
+      { type: "OR", reqs: ["GDS 181", "GEOG 181", "GDS 187", "GEOG 187"] }
     ],
     antireqs: ["GEOG 281"],
     tags: [],
@@ -23193,7 +23201,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Advanced image processing techniques of digital remote sensing measurements (e.g. radar systems, optical and infrared systems) from ground, aircraft and satellite instrument systems. Techniques are applied to the study of physical and human environments.",
     prereqs: [
-      { type: "AND", reqs: ["GEOG 271"] }
+      { type: "OR", reqs: ["GDS 271", "GEOG 271"] }
     ],
     antireqs: ["GEOG 371"],
     tags: [],
@@ -23206,7 +23214,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students learn theoretical and operational approaches to advanced spatial analysis using geographical information systems. Emphasis is placed on the use of automation procedures using models and programming to address a variety of topics that may include but are not limited to digital terrain modelling, suitability analysis, network analysis, and cell-based models. The domain of spatial problems explored may vary by instructor.",
     prereqs: [
-      { type: "AND", reqs: ["PLAN 281"] }
+      { type: "OR", reqs: ["GDS 281", "GEOG 281", "PLAN 281"] }
     ],
     antireqs: [],
     tags: [],
@@ -23219,7 +23227,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course focuses on design and development of a GIS database. It addresses theoretical issues regarding data models used in GIS and data modeling techniques used in designing spatial databases. It considers the processing required to input data from a variety of sources and clean and edit a multi-theme database and introduces students to creation and use of internet map services.",
     prereqs: [
-      { type: "AND", reqs: ["PLAN 281"] }
+      { type: "OR", reqs: ["GDS 281", "GEOG 281", "PLAN 281"] }
     ],
     antireqs: ["GEOG 387"],
     tags: [],
@@ -23232,7 +23240,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Digital image analysis for resource mapping and evaluation using remote sensing data. Topics range from initial data selection to final map production and assessment. Using commercial image analysis software, students will analyse data for a selected area and produce a portfolio of results. In addition, they will undertake a literature review on a selected topic and present highlights of the review at an end-of-term mini-conference.",
     prereqs: [
-      { type: "OR", reqs: ["GEOG 371", "GEOG 471"] }
+      { type: "OR", reqs: ["GDS 371", "GEOG 371", "GEOG 471"] }
     ],
     antireqs: [],
     tags: [],
@@ -23245,7 +23253,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The development, implementation, and presentation of a response to a set of GIS related project requirements is the focus of this course. Students work in small teams to enhance and develop their abilities to work with GIS and related spatial technologies and analytical methods in an advanced project setting. The nature of the project requirements and themes varies with faculty and student strengths and interests. Projects may emphasize development of software applications, use of programming, or advanced GIS analysis methods, and draw from theme areas such as environment studies and management, human and physical geography, or planning.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["GEOG 387"] }, { type: "AND", reqs: ["PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["GDS 387", "GEOG 387"] }, { type: "OR", reqs: ["GDS 381", "GEOG 381", "PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
     ],
     antireqs: ["GEOG 481"],
     tags: [],
@@ -24090,7 +24098,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Concepts of geodesy and surveying, Earth's gravity field and the geoid, and measurement techniques applied to geomatics are examined. Field studies include the use of the level, the total station, and GPS for doing distance and angle measurements, leveling, traversing, and topographic surveying.",
     prereqs: [
-      { type: "OR", reqs: ["GEOG 181", "GEOG 187"] }
+      { type: "OR", reqs: ["GDS 181", "GEOG 181", "GDS 187", "GEOG 187"] }
     ],
     antireqs: [],
     tags: [],
@@ -24336,7 +24344,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students learn theoretical and operational approaches to advanced spatial analysis using geographical information systems. Emphasis is placed on the use of automation procedures using models and programming to address a variety of topics that may include but are not limited to digital terrain modeling, suitability analysis, network analysis, and cell-based models. The domain of spatial problems explored may vary by instructor.",
     prereqs: [
-      { type: "AND", reqs: ["PLAN 281"] }
+      { type: "OR", reqs: ["GEOG 281", "PLAN 281"] }
     ],
     antireqs: [],
     tags: [],
@@ -24349,7 +24357,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course focuses on design and development of a GIS database. It addresses theoretical issues regarding data models used in GIS and data modeling techniques used in designing spatial databases. It considers the processing required to input data from a variety of sources and clean and edit a multi-theme database and introduces students to creation and use of internet map services.",
     prereqs: [
-      { type: "AND", reqs: ["PLAN 281"] }
+      { type: "OR", reqs: ["GEOG 281", "PLAN 281"] }
     ],
     antireqs: [],
     tags: [],
@@ -24617,7 +24625,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course develops the capacity of students to apply methods of spatial demography. Spatial demography refers to the statistical study of human population using spatial methods for analyzing demographic data. It can provide insights into the understanding of geographic variations of population's characteristics, which in turn can help to make better plans in building the environment. Through this course, students will learn the basic concepts, data sources, data issues, methodologies, and applications of spatial demography.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["ENVS 278"] }, { type: "OR", reqs: ["GEOG 281", "PLAN 281"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["ENVS 278"] }, { type: "OR", reqs: ["GDS 281", "GEOG 281", "PLAN 281"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -24663,7 +24671,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will focus on current issues at the intersection of health, planning, and the built and natural environments. Students will learn the history and evolution of both public health and urban planning professions and academic disciplines and gain an appreciation of the theories and methods used in each. Students will also learn about specific health and planning issues (e.g., air pollution, physical activity, injury, mental health) as well as how better health and health equity can be built into future cities. Students will enhance interdisciplinary collaboration skills by working with classmates across faculties on multiple activities.",
     prereqs: [
-      { type: "OR", reqs: ["PLAN 233", "GSJ 260", "ERS 253", "GEOG 325"] }
+      { type: "OR", reqs: ["PLAN 233", "HLTH 260", "GSJ 260", "ERS 253", "GEOG 325"] }
     ],
     antireqs: [],
     tags: [],
@@ -24772,7 +24780,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Agriculture has destabilized the Earth's ecosystems at the planetary scale. Socio-cultural, economic, and political dimensions also shape the sustainability and resilience of our global and local food systems. This seminar course takes a regional focus to ground our discussions of pertinent concepts, challenges, and opportunities. We will explore regional issues and initiatives linked to food security, food sovereignty, resilient agriculture and agro-ecology, the energy-water-food nexus, food policy, food supply chains, urban food systems, alternative food initiatives, sustainable diets, and food waste reduction all within the context of the case study region.",
     prereqs: [
-      { type: "AND", reqs: ["ERS 361"] }
+      { type: "OR", reqs: ["GEOG 361", "ERS 361"] }
     ],
     antireqs: [],
     tags: [],
@@ -24842,7 +24850,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The development, implementation, and presentation of a response to a set of GIS related project requirements is the focus of this course. Students work in small teams to enhance and develop their abilities to work with GIS and related spatial technologies and analytical methods in an advanced project setting. The nature of the project requirements and themes varies with faculty and student strengths and interests. Projects may emphasize development of software applications, use of programming, or advanced GIS analysis methods, and draw from theme areas such as environment studies and management, human and physical geography, or planning.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["PLAN 387"] }, { type: "AND", reqs: ["PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["GEOG 387", "PLAN 387"] }, { type: "OR", reqs: ["GEOG 381", "PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -24879,7 +24887,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Built around a set of key issues in the management of Geographic Information Systems (GIS). Focuses on middle management concerns and covers topics including GIS needs assessment, benchmarking, the law and spatial data, spatial data warehousing, multi-user GIS modelling, and GIS application development. Uses of GIS in both public and private sector organizations are covered.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["PLAN 381"] }, { type: "AND", reqs: ["PLAN 387"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["GEOG 381", "PLAN 381"] }, { type: "OR", reqs: ["GEOG 387", "PLAN 387"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -25426,7 +25434,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Variations in the meaning and significance of death and dying will be considered from a psychological perspective, with particular attention to the contexts (e.g., cultural, familial, life-span developmental) in which these variations occur.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -25439,7 +25447,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will focus on the normative psychosocial aspects of development of the individual and their influence on the individual's physical and mental health and well-being. Through the use of a developmental systems, lifespan approach, the course will emphasize the life-long process of development.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: ["HLTH 320", "GERON 320"],
     tags: [],
@@ -25476,7 +25484,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to individual and population aging. Topics discussed include: aging from a historical and comparative perspective; aging in subcultures; aging and the social structure; aging and social processes; aging and the environment; work and retirement; and aging and leisure patterns.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["HEALTH 107"] }] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "OR", reqs: ["AHS 107", "HEALTH 107"] }] },
       { type: "OR", reqs: [{ type: "AND", reqs: ["GSJ 101"] }, { type: "AND", reqs: ["GSJ 102"] }] }
     ],
     antireqs: [],
@@ -25503,7 +25511,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course provides an opportunity for critical discussion and analysis of a range of key issues in aging and aging research, and of health system and health policy issues affecting older persons. Speakers will represent a variety of disciplines, reflecting the importance of interdisciplinary perspectives in aging research, as well as the combination of biomedical and psychosocial factors that contribute to healthy aging or to the development of frailty and chronic disease.",
     prereqs: [
-      { type: "AND", reqs: ["HLTH 201"] }
+      { type: "OR", reqs: ["GERON 201", "HLTH 201"] }
     ],
     antireqs: [],
     tags: [],
@@ -25573,7 +25581,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course is a continuation of GRK102/RCS102 and to expand students' experience of reading and translating Greek texts. Students will engage with longer passages of adapted and unadapted texts, thereby consolidating their theoretical and practical understanding of grammar and internalize conventional translation techniques. Students also will strengthen their ability to master linguistic problems systematically. Students will complete the study of ancient Greek grammar on the basis of the course book and thus be prepared to read and translate Greek authors in GRK202/RCS224, and further studies.",
     prereqs: [
-      { type: "AND", reqs: ["RCS 102"] }
+      { type: "OR", reqs: ["GRK 102", "RCS 102"] }
     ],
     antireqs: [],
     tags: [],
@@ -26121,7 +26129,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "We are becoming a global community; increasingly, health concerns are international in nature and impact. The student will build upon core content concerning population and public health, health systems, and social determinants of health to address emerging global health concerns.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["HLTH 101"] }, { type: "AND", reqs: ["HLTH 102"] }] }, { type: "AND", reqs: ["HLTH 260"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["HLTH 101"] }, { type: "AND", reqs: ["HLTH 102"] }] }, { type: "OR", reqs: ["GSJ 260", "HLTH 260"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -27880,7 +27888,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Variations in the meaning and significance of death and dying will be considered from a psychological perspective, with particular attention to the contexts (e.g., cultural, familial, life-span developmental) in which these variations occur.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -27893,7 +27901,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will focus on the normative psychosocial aspects of development of the individual and their influence on the individual's physical and mental health and well-being. Through the use of a developmental systems, lifespan approach, the course will emphasize the life-long process of development.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: ["HLTH 320", "GERON 320"],
     tags: [],
@@ -27941,7 +27949,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Enormous inequalities in health persist both within and between countries. These inequalities can be seen across various axes including gender, ethnicity, and access to material resources. As such, those relatively deprived/underprivileged have substantially poorer health than those better off. The course will demonstrate the extent of inequalities in health, and it will explore current theories explaining how inequalities arise, focusing on behavioural/cultural, psychosocial, and structural/material explanations. The course will also investigate the role of various approaches to economic and social policy in creating or reducing inequalities.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["HEALTH 107"] }, { type: "AND", reqs: ["SOC 101"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["AHS 107", "HEALTH 107"] }, { type: "AND", reqs: ["SOC 101"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -27978,7 +27986,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The primary objective of the course will be to explore the dynamic and bidirectional relationship that develops between the brain and physical health over the life span. By investigating the interaction of individual biological factors (e.g., genetic, epigenetic, and life history traits) and social context (e.g., poverty, socioeconomic position), we would hope to understand how the brain acts as both a target and mediator of processes that influence a person's health and vulnerability to disease. Topics such as developmental programming, gene-environment interactions, resilience, and stress physiology will be considered.",
     prereqs: [
-      { type: "OR", reqs: ["HEALTH 150", "BIOL 130", "PSYCH 261"] },
+      { type: "OR", reqs: ["AHS 150", "HEALTH 150", "BIOL 130", "PSYCH 261"] },
       { type: "AND", reqs: ["PSYCH 101"] }
     ],
     antireqs: [],
@@ -28120,7 +28128,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to individual and population aging. Topics discussed include: aging from a historical and comparative perspective; aging in subcultures; aging and the social structure; aging and social processes; aging and the environment; work and retirement; and aging and leisure patterns.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["HEALTH 107"] }, { type: "AND", reqs: ["GSJ 101"] }, { type: "AND", reqs: ["GSJ 102"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "OR", reqs: ["AHS 107", "HEALTH 107"] }, { type: "AND", reqs: ["GSJ 101"] }, { type: "AND", reqs: ["GSJ 102"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -28146,7 +28154,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines the joint contribution of social processes and neurobiology to the risk for and development of mental health conditions in the modern world. Topics may include the social neurobiology of affective disorders (e.g., anxiety, depression, post-traumatic stress disorder), eating disorders, addictions, and suicide.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 101"] }, { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["STAT 202"] }, { type: "AND", reqs: ["BIOL 361"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["KIN 232"] }, { type: "AND", reqs: ["KIN 354"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 291"] }, { type: "AND", reqs: ["PSYCH 292"] }, { type: "AND", reqs: ["PSYCH 261"] }] }, { type: "OR", reqs: ["HLTH 204", "HLTH 205", "HLTH 333"] }, { type: "OR", reqs: ["HEALTH 150", "REC 371"] }] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 101"] }, { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["STAT 202"] }, { type: "AND", reqs: ["BIOL 361"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["KIN 232"] }, { type: "AND", reqs: ["KIN 354"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 291"] }, { type: "AND", reqs: ["PSYCH 292"] }, { type: "AND", reqs: ["PSYCH 261"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["HLTH 204", "HLTH 205"] }, { type: "AND", reqs: ["HLTH 333"] }] }, { type: "AND", reqs: [{ type: "OR", reqs: ["AHS 150", "HEALTH 150"] }, { type: "AND", reqs: ["REC 371"] }] }] }] }
     ],
     antireqs: ["HLTH 460"],
     tags: [],
@@ -28205,7 +28213,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course provides an opportunity for critical discussion and analysis of a range of key issues in aging and aging research, and of health system and health policy issues affecting older persons. Speakers will represent a variety of disciplines, reflecting the importance of interdisciplinary perspectives in aging research, as well as the combination of biomedical and psychosocial factors that contribute to healthy aging or to the development of frailty and chronic disease.",
     prereqs: [
-      { type: "AND", reqs: ["HLTH 201"] }
+      { type: "OR", reqs: ["GERON 201", "HLTH 201"] }
     ],
     antireqs: [],
     tags: [],
@@ -28268,7 +28276,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will focus on current issues at the intersection of health, planning, and the built and natural environments. Students will learn the history and evolution of both public health and urban planning professions and academic disciplines and gain an appreciation of the theories and methods used in each. Students will also learn about specific health and planning issues (e.g., air pollution, physical activity, injury, mental health) as well as how better health and health equity can be built into future cities. Students will enhance interdisciplinary collaboration skills by working with classmates across faculties on multiple activities.",
     prereqs: [
-      { type: "OR", reqs: ["PLAN 233", "GSJ 260", "ERS 253", "GEOG 325"] }
+      { type: "OR", reqs: ["PLAN 233", "HLTH 260", "GSJ 260", "ERS 253", "GEOG 325"] }
     ],
     antireqs: [],
     tags: [],
@@ -29679,7 +29687,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A continuation of INTEG420A.",
     prereqs: [
-      { type: "AND", reqs: ["INTEG 420A"] }
+      { type: "OR", reqs: ["INTEG 420", "INTEG 420A"] }
     ],
     antireqs: [],
     tags: [],
@@ -30845,7 +30853,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to individual and population aging. Topics discussed include: aging from a historical and comparative perspective; aging in subcultures; aging and the social structure; aging and social processes; aging and the environment; work and retirement; and aging and leisure patterns.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["HEALTH 107"] }, { type: "AND", reqs: ["GSJ 101"] }, { type: "AND", reqs: ["GSJ 102"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "OR", reqs: ["AHS 107", "HEALTH 107"] }, { type: "AND", reqs: ["GSJ 101"] }, { type: "AND", reqs: ["GSJ 102"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -30858,7 +30866,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will provide an overview of the field of sport and exercise psychology and examine how various factors impact our interest, passion, and commitment to sport, exercise, and physical activity. Topics include personality, motivation, team dynamics, coaching psychology, interventions, aggression, body image, and youth development through sport.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31650,7 +31658,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the central role of surveillance in shaping power relations and knowledge across a range of social and cultural contexts. Foundational historical, theoretical, and empirical texts that define the field of surveillance studies will be explored.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
     ],
     antireqs: ["LS 203", "LEC 001", "LEC 041", "SOC 230"],
     tags: [],
@@ -31663,9 +31671,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introductory survey of the research techniques commonly employed by sociologists, criminologists, and legal studies researchers. The formulation of research designs appropriate to various kinds of intellectual problems in social science is stressed.",
     prereqs: [
-      { type: "OR", reqs: ["LS 101", "SOC 101R"] }
+      { type: "OR", reqs: ["LS 101", "SOC 101", "SOC 101R"] }
     ],
-    antireqs: ["SDS 251R", "PSYCH 291", "SMF 220", "SWREN 251R"],
+    antireqs: ["SDS 251R", "PSYCH 291", "SRF 220", "SMF 220", "SWREN 251R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -31676,7 +31684,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A systematic analysis and criticism is presented of biological, psychological, psychoanalytical, and sociological theories of juvenile delinquency. Attention is given to statistics and contemporary research with special emphasis on the distribution and types of delinquent subcultures.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31689,7 +31697,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The deviance-making process is examined in a variety of social contexts. This course examines the emergence of rules and control agencies, the processes by which people become involved in deviant activities, and the contingencies affecting their careers as deviants.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31702,7 +31710,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will examine the substance of victimization: the scientific study of victims, the process, etiology, and consequences of victimization. Topics will include victims and politics, the victims' movement, victim-precipitation, the victimization of women, and family violence.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31715,7 +31723,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of sociological research and theory in the field of mental disorders particularly as they apply to issues of law and social control. Topics include mental health legislation, the medical model of mental \"illness,\" the epidemiology of mental disorder, family processes and psychiatric hospitalization, public attitudes and social stigma, and specific forms of mental disorder.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31728,7 +31736,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of the major theories of crime causation and their implications for the development of social policy. Both historical and contemporary theories will be discussed.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31741,7 +31749,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Decisions to process offenders and the role of social factors in the Canadian criminal justice system are critically examined. Focal issues include police discretion, the legal profession, and prison systems.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31754,7 +31762,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Sociological analysis of research and theory on selected criminal activities. Motivation, modus operandi, and the social characteristics of offenders will be examined in relation to such specific crimes as drug and sexual offenses, theft, robbery, murder, organized crime, and/or other criminal activities.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31800,7 +31808,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course offers an introduction to the study of terrorism, with a primary focus on sociological approaches. The course examines the history, causes, and diversity of forms of terrorist groups and the process of radicalization, suicide terrorism, and some aspects of the counter-terrorism response of states.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31824,7 +31832,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of select criminal organizations in North America. Particular attention will be given to the social history of \"the mafia\" and the development of legal tools for policing criminal organizations. Additional themes for discussion include enterprise and economic crimes, corruption, and the role of women in organized crime.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31848,7 +31856,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Psychological principles drawn from a variety of subdisciplines (e.g., social, clinical, cognitive) will be surveyed in terms of their relevance and application to the legal system. Topics may include jury selection and decision-making, eyewitness testimony, insanity defense, competency assessment, risk assessment, and attitudes toward law and the legal process.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -31872,9 +31880,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A basic course in statistics used in social science research including sampling, central tendency, probability, and covariance, as illustrated in specifically sociological and criminological data.",
     prereqs: [
-      { type: "OR", reqs: ["LS 101", "SOC 101R"] }
+      { type: "OR", reqs: ["LS 101", "SOC 101", "SOC 101R"] }
     ],
-    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SMF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
+    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SRF 230", "SMF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -31932,7 +31940,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Through the study of current events in North America, students will examine key theoretical frameworks and questions in the sociology of law. Topics may include the contradictory role law plays in both resolving and exacerbating social inequalities, the persistence of racism, sexism, and other forms of marginalization despite the successes of progressive civil and human rights movements, and controversies surrounding the administration of criminal justice. In examining these questions, students will engage with ideas, arguments, and strategies within socio-legal scholarship and will learn to recognize the strengths and limitations of the law to address social problems.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -31956,7 +31964,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to privacy as a socio-legal concept and to major debates surrounding privacy in contemporary contexts. National and international frameworks for the regulation of privacy will be examined and may include analysis of major cases in privacy law.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -31969,7 +31977,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of theories of juvenile justice, juvenile law, and the structure and operations of juvenile systems, especially in Canada.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 222"] }
+      { type: "OR", reqs: ["LS 222", "SOC 222"] }
     ],
     antireqs: [],
     tags: [],
@@ -32020,7 +32028,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Despite the commonly held belief that sexuality is nothing more than \"doing what comes naturally,\" cultural definitions, including prohibitions against specific forms of conduct, impinge upon the most private or intimate of acts. This course examines the social construction and control of sexuality through law.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -32033,7 +32041,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A critical criminological and sociological examination of theories and practices of punishment. This course will examine transformations in penal theory, penal management, and penal institutions and their social and policy implications.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -32059,7 +32067,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of the causes and impact of the illegal traffic in goods and services in Canada and internationally. Topics may include human trafficking, trade in illicit drugs and weapons, money laundering and financing of terror, and the relationship between trafficking and state political violence.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -32072,7 +32080,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The course examines the relationship between the framing of (in)security and policing as a dominant approach to govern risk in our modern era. Topics may include the policing of political protest, the Anthropocene, and the Internet. Students will analyze what's at stake with the diffusion of security in social life.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: ["LS 330", "LEC 001", "SOC 330"],
     tags: [],
@@ -32260,7 +32268,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The societal context of policing, courts, and corrections is examined to understand how social control and the law are used in the criminal justice system. Special emphasis is placed on the socio-economic, legal, political, and situational environment that shapes responses to different categories of offenders and offences.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -34236,7 +34244,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course uses a quantitative approach to problem solving using mathematical modelling, solution by solver, and output and sensitivity analysis. Students learn how to analyze and solve decision problems in Management and Engineering systems following the Engineering process: understanding the problem, identifying appropriate models and solution methods, formulating and structuring the model, and interpreting the results. The course covers linear, integer, and nonlinear, optimization modelling and dynamic programming.",
     prereqs: [],
-    antireqs: ["MSCI 331"],
+    antireqs: ["MSE 331", "MSCI 331"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -34249,7 +34257,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["MSE 121"] }
     ],
-    antireqs: ["BME 122", "CS 240E", "ECE 250", "MTE 140", "SYDE 223"],
+    antireqs: ["BME 122", "CS 240", "CS 240E", "ECE 250", "MTE 140", "SYDE 223"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -34411,10 +34419,10 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course exposes students to production planning and inventory control approaches in industrial and service systems. Production planning topics cover capacity and resources planning, production scheduling, manufacturing resource planning, just-in-time and lean manufacturing. Inventory control topics cover lot sizing policies, deterministic and stochastic inventory policies. The course involves a design project of a production and/or inventory system.",
     prereqs: [
-      { type: "AND", reqs: ["MSCI 131"] },
-      { type: "OR", reqs: ["CHE 220", "CIVE 224", "ECE 306", "ECE 307", "ENVE 224", "ME 202", "MSCI 253", "MTE 201", "STAT 206", "STAT 231", "STAT 241", "SYDE 212"] }
+      { type: "OR", reqs: ["MSE 131", "MSCI 131"] },
+      { type: "OR", reqs: ["CHE 220", "CIVE 224", "ECE 306", "ECE 307", "ENVE 224", "ME 202", "MSE 253", "MSCI 253", "MTE 201", "STAT 206", "STAT 231", "STAT 241", "SYDE 212"] }
     ],
-    antireqs: ["MSCI 432"],
+    antireqs: ["MSE 432", "MSCI 432"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -34495,7 +34503,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Teams formed in MSE302 conduct concept generation and detailed design iterations on the design problem formulated in MSE302, or on a new customer-defined problem. Project progress is communicated and evaluated in periodic design reviews. Teams establish and maintain suitable project control and team processes.",
     prereqs: [
-      { type: "AND", reqs: ["MSCI 302"] }
+      { type: "OR", reqs: ["MSE 302", "MSCI 302"] }
     ],
     antireqs: [],
     tags: [],
@@ -34531,7 +34539,10 @@ export const RAW_COURSES: RawCourse[] = [
     title: "Economic Impact of Technological Change and Entrepreneurship",
     units: 0.5,
     description: "This course is designed to analyze the impact of technological change and entrepreneurship at a firm and societal level, primarily in terms of the economic antecedents and consequences of new technology. The scope of the course ranges from the study of the determination of productivity and its effect on economic growth to the determination of innovative activity and performance.",
-    prereqs: [],
+    prereqs: [
+      { type: "OR", reqs: ["AE 392", "BME 364", "CIVE 392", "ENVE 392", "GEOE 392", "ECON 101", "MSE 261", "MSCI 261", "SYDE 262"] },
+      { type: "OR", reqs: ["AE 224", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECE 306", "ECON 221", "ENVE 224", "ENVS 278", "ME 202", "MSE 251", "MSCI 251", "MTE 201", "NE 215", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SOC 280", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SYDE 212"] }
+    ],
     antireqs: [],
     tags: [],
     majors: ["any"],
@@ -34543,7 +34554,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduction to operations research models and methods for problems with random, stochastic, and probabilistic components. Topics include birth and death processes, branching processes, waiting line models, and Markov decision processes. Applications include the design, modelling, and analysis of service and manufacturing systems, with emphasis on important functions such as queueing, inventory, reliability, equipment replacement, and maintenance.",
     prereqs: [
-      { type: "OR", reqs: ["AE 224", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECE 306", "ENVE 224", "ME 202", "MSCI 253", "MTE 201", "NE 215", "STAT 206", "STAT 211", "STAT 231", "STAT 241", "SYDE 212"] }
+      { type: "OR", reqs: ["AE 224", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECE 306", "ENVE 224", "ME 202", "MSE 253", "MSCI 253", "MTE 201", "NE 215", "STAT 206", "STAT 211", "STAT 231", "STAT 241", "SYDE 212"] }
     ],
     antireqs: ["STAT 333"],
     tags: [],
@@ -34569,7 +34580,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course exposes students to a variety of application areas in management engineering and introduces to them the challenges inherent in implementing new management engineering systems. Topics will be chosen from areas such as manufacturing, services, logistics, finance, health care, and engineering.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["MSCI 332"] }, { type: "AND", reqs: ["MSCI 333"] }, { type: "AND", reqs: ["MSCI 431"] }, { type: "AND", reqs: ["MSCI 334"] }] }, { type: "AND", reqs: ["MSCI 432"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["MSE 332", "MSCI 332"] }, { type: "OR", reqs: ["MSE 333", "MSCI 333"] }, { type: "OR", reqs: ["MSE 431", "MSCI 431"] }, { type: "OR", reqs: ["MSE 334", "MSCI 334"] }] }, { type: "OR", reqs: ["MSE 432", "MSCI 432"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -34595,7 +34606,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The course focuses on practical optimization that can solve real-world, complex problems. It covers techniques applicable in domains such as data-driven optimization and machine learning. Topics include modelling for resolvability, decomposition and large-scale optimization, nonlinear search methods, soft computing, and metaheuristics. The course emphasizes the design of algorithms and their computer implementation.",
     prereqs: [
-      { type: "OR", reqs: ["BME 411", "CHE 521", "CO 250", "ENVE 335", "MSCI 331", "MSCI 332", "SYDE 411"] }
+      { type: "OR", reqs: ["BME 411", "CHE 521", "CO 250", "ENVE 335", "MSE 331", "MSCI 331", "MSE 332", "MSCI 332", "SYDE 411"] }
     ],
     antireqs: [],
     tags: [],
@@ -34608,10 +34619,10 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course provides an introduction to analysis, design, and implementation of decision support systems for engineering and business applications. Operations research modelling techniques and software are integrated with database systems and computer interfaces to create systems that aid managerial decision-making. This course also discusses challenges in designing and implementing decision support systems based on models drawn from Operations Research.",
     prereqs: [
-      { type: "AND", reqs: ["MSCI 332"] },
-      { type: "OR", reqs: ["CS 348", "MSCI 245"] },
-      { type: "OR", reqs: ["CS 247", "MSCI 342", "SYDE 322"] },
-      { type: "OR", reqs: ["CS 449", "MSCI 343", "SYDE 548"] }
+      { type: "OR", reqs: ["MSE 332", "MSCI 332"] },
+      { type: "OR", reqs: ["CS 348", "MSE 245", "MSCI 245"] },
+      { type: "OR", reqs: ["CS 247", "MSE 342", "MSCI 342", "SYDE 322"] },
+      { type: "OR", reqs: ["CS 449", "MSE 343", "MSCI 343", "SYDE 548"] }
     ],
     antireqs: [],
     tags: [],
@@ -34634,7 +34645,10 @@ export const RAW_COURSES: RawCourse[] = [
     title: "Introduction to Machine Learning",
     units: 0.5,
     description: "This course provides an introduction to machine learning, including supervised and unsupervised learning. Emphasis is placed on proper procedures for the training and testing of models. Topics covered may include data cleaning and transformation, overfitting and generalization, n-fold cross validation, regression, decision trees, neural networks, rule finding, and clustering. Students learn to apply machine learning methods to management engineering problems using common tools such as R and Python.",
-    prereqs: [],
+    prereqs: [
+      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["CS 231"] }, { type: "AND", reqs: ["CS 234"] }] }, { type: "OR", reqs: ["BME 122", "CS 240", "CS 240E", "ECE 250", "MSE 240", "MSCI 240", "MTE 140", "SYDE 223"] }] },
+      { type: "OR", reqs: ["AE 224", "BME 213", "CHE 220", "CIVE 224", "ECE 307", "ENVE 224", "ME 202", "MSE 253", "MSCI 253", "MTE 201", "NE 215", "STAT 206", "STAT 231", "STAT 241", "SYDE 212"] }
+    ],
     antireqs: ["BME 522", "CHE 253", "CS 480", "ECE 457B", "SYDE 522"],
     tags: [],
     majors: ["any"],
@@ -34646,7 +34660,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course deals with normative, descriptive, and prescriptive theories and models of decision making under uncertainty. The course focuses on concepts such as risk measures, Bayes theorem, and basic and multi-attribute utility theories. The course uses these concepts to build analytical decision-making models considering the randomness and/or risk-attitude of the decision-makers. Various forms of decision analysis techniques will be covered and typically include, expected utility maximization, the value of information analysis, one/two-way sensitivity analysis, and sequential Bayesian inference. Practical uses and limitations of the models and techniques will be illustrated.",
     prereqs: [
-      { type: "OR", reqs: ["AE 224", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECE 306", "ENVE 224", "MSCI 251", "ME 202", "MTE 201", "NE 215", "STAT 206", "STAT 211", "STAT 231", "STAT 241", "SYDE 212"] }
+      { type: "OR", reqs: ["AE 224", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECE 306", "ENVE 224", "MSE 251", "MSCI 251", "ME 202", "MTE 201", "NE 215", "STAT 206", "STAT 211", "STAT 231", "STAT 241", "SYDE 212"] }
     ],
     antireqs: [],
     tags: [],
@@ -34738,7 +34752,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduction to electronic digital computers, hardware and software organization, examples of efficient numerical algorithms for basic scientific computations.",
     prereqs: [],
-    antireqs: ["CIVE 121", "ECE 150", "ME 101", "MSCI 121", "SYDE 121"],
+    antireqs: ["CIVE 121", "ECE 150", "ME 101", "MSE 121", "MSCI 121", "SYDE 121"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -34797,7 +34811,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["MATH 118"] }
     ],
-    antireqs: ["CIVE 224", "ECON 221", "MSCI 252", "ME 202", "PSCI 314", "PSYCH 291", "PSYCH 292", "REC 371", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 220", "STAT 221", "STAT 231", "STAT 241", "SYDE 212"],
+    antireqs: ["CIVE 224", "ECON 221", "MSCI 252", "ME 202", "PSCI 314", "PSYCH 291", "PSYCH 292", "REC 371", "SOC 280", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 220", "STAT 221", "STAT 231", "STAT 241", "SYDE 212"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -35135,7 +35149,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Dynamic system modelling: linear, nonlinear, state-space, sample data systems, computer simulation, system identification. Discrete system stability and dynamic performance. Nonlinear system analysis, limit cycles. Digital control system design: emulation methods, z-domain, frequency domain, pole placement. Implementation of digital controllers. Laboratory projects in computer control of mechatronic and other systems.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["ECE 380"] }, { type: "AND", reqs: ["MTE 360"] }, "ME 360", { type: "AND", reqs: ["SYDE 352"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["ECE 380"] }, { type: "AND", reqs: ["MTE 360"] }, { type: "AND", reqs: ["ME 360"] }, { type: "AND", reqs: ["SYDE 352"] }] }
     ],
     antireqs: ["ECE 481", "ECE 484"],
     tags: [],
@@ -39639,7 +39653,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Intelligence is the capacity to learn, understand, reason, act, and manage other mental functions. Students will learn to systematically compare intelligence as it operates in computers, humans, and other animals. Students will engage with general questions about the nature and kinds of intelligence as well as examine how intelligence is realized in computers and animals. Through an examination of both standard measures of intelligence and less orthodox characterizations of the concept of intelligence, students will develop a broad understanding of cognition and its application within and outside of the biological realm.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 256"] }
+      { type: "OR", reqs: ["PHIL 256", "PSYCH 256"] }
     ],
     antireqs: [],
     tags: [],
@@ -39841,7 +39855,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An interdisciplinary discussion of central issues concerned with mind and intelligence such as representation, meaning, inference, and consciousness.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 256"] }
+      { type: "OR", reqs: ["PHIL 256", "PSYCH 256"] }
     ],
     antireqs: [],
     tags: [],
@@ -40436,10 +40450,10 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Temperature and thermodynamic equilibrium. Work, internal energy, heat. First law. Kinetic theory of gases and the Maxwell-Boltzmann distribution. Absolute temperature, reversibility, entropy and the second law. Thermodynamic potentials and Maxwell's relations. Phase transitions. Third Law. Fundamental principles of statistical mechanics including the microcanonical and canonical ensembles.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["AMATH 250"] }, { type: "AND", reqs: ["AMATH 251"] }, { type: "AND", reqs: ["MATH 228"] }] },
-      { type: "AND", reqs: [{ type: "AND", reqs: ["ECE 206"] }, { type: "AND", reqs: ["MATH 212"] }, { type: "AND", reqs: ["MATH 217"] }, { type: "AND", reqs: ["MATH 227"] }, { type: "AND", reqs: ["MATH 237"] }, { type: "AND", reqs: ["MATH 247"] }, { type: "AND", reqs: ["NE 217"] }] },
-      { type: "AND", reqs: [{ type: "AND", reqs: ["PHYS 267"] }, { type: "AND", reqs: ["STAT 220"] }, { type: "AND", reqs: ["STAT 230"] }, { type: "AND", reqs: ["STAT 240"] }] },
-      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["AMATH 271"] }, { type: "AND", reqs: ["PHYS 121"] }] }, { type: "AND", reqs: ["PHYS 111"] }] }
+      { type: "OR", reqs: ["AMATH 250", "AMATH 251", "MATH 228"] },
+      { type: "OR", reqs: ["ECE 206", "MATH 212", "MATH 217", "MATH 227", "MATH 237", "MATH 247", "NE 217"] },
+      { type: "OR", reqs: ["PHYS 267", "STAT 220", "STAT 230", "STAT 240"] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["AMATH 271", "PHYS 121"] }, { type: "AND", reqs: ["PHYS 111"] }] }
     ],
     antireqs: ["CHEM 254", "ECE 403", "PHYS 358", "PHYS 359"],
     tags: [],
@@ -40792,7 +40806,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["PHYS 363"] },
       { type: "OR", reqs: ["AMATH 373", "PHYS 334"] },
-      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["PHYS 364"] }, { type: "AND", reqs: ["PHYS 365"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["AMATH 351"] }, { type: "OR", reqs: ["AMATH 353", "PMATH 332"] }] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["PHYS 364"] }, { type: "AND", reqs: ["PHYS 365"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["AMATH 351"] }, { type: "OR", reqs: ["AMATH 353", "AMATH 332", "PMATH 332"] }] }] }
     ],
     antireqs: [],
     tags: [],
@@ -41206,7 +41220,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduction to the fundamental concepts and use of Geographic Information Systems (GIS). Students learn about the nature of geographic information and how to store, manipulate and analyze spatial data in a range of application areas. Students will learn underlying theory in lectures and gain a working knowledge of GIS software in lab sessions.",
     prereqs: [
-      { type: "OR", reqs: ["GEOG 181", "GEOG 187"] }
+      { type: "OR", reqs: ["GDS 181", "GEOG 181", "GDS 187", "GEOG 187"] }
     ],
     antireqs: ["GEOG 281"],
     tags: [],
@@ -41333,7 +41347,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "This course develops the capacity of students to apply research methods to planning-related issues. Examination of a variety of alternative approaches to designing and conducting research. Students learn how to become informed consumers and producers of planning-related research.",
     prereqs: [
       { type: "AND", reqs: ["ENVS 278"] },
-      { type: "OR", reqs: ["GEOG 281", "PLAN 281"] }
+      { type: "OR", reqs: ["GDS 281", "GEOG 281", "PLAN 281"] }
     ],
     antireqs: ["ENBUS 306", "ERS 302", "INTEG 340"],
     tags: [],
@@ -41407,7 +41421,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students learn theoretical and operational approaches to advanced spatial analysis using geographical information systems. Emphasis is placed on the use of automation procedures using models and programming to address a variety of topics that may include but are not limited to digital terrain modelling, suitability analysis, network analysis, and cell-based models. The domain of spatial problems explored may vary by instructor.",
     prereqs: [
-      { type: "AND", reqs: ["PLAN 281"] }
+      { type: "OR", reqs: ["GDS 281", "GEOG 281", "PLAN 281"] }
     ],
     antireqs: [],
     tags: [],
@@ -41420,7 +41434,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course focuses on design and development of a GIS database. It addresses theoretical issues regarding data models used in GIS and data modeling techniques used in designing spatial databases. It considers the processing required to input data from a variety of sources and clean and edit a multi-theme database and introduces students to creation and use of internet map services.",
     prereqs: [
-      { type: "AND", reqs: ["PLAN 281"] }
+      { type: "OR", reqs: ["GEOG 281", "PLAN 281"] }
     ],
     antireqs: [],
     tags: [],
@@ -41515,7 +41529,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "This course will focus on understanding, interpreting, and designing computational models of urban systems. Topics include urban land-use change, transportation, public health, and environmental health. Students will learn how to critically review and interpret urban simulation models and discuss their applications of urban simulation models to planning case studies. Students will also learn how to develop an urban modelling research question, identify needed inputs, and identify output knowledge and how it can be used. Students will develop/enhance their analytical and communication skills.",
     prereqs: [
       { type: "AND", reqs: ["ENVS 278"] },
-      { type: "OR", reqs: ["GEOG 281", "PLAN 281"] }
+      { type: "OR", reqs: ["GDS 281", "GEOG 281", "PLAN 281"] }
     ],
     antireqs: [],
     tags: [],
@@ -41539,7 +41553,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course develops the capacity of students to apply methods of spatial demography. Spatial demography refers to the statistical study of human population using spatial methods for analyzing demographic data. It can provide insights into the understanding of geographic variations of population's characteristics, which in turn can help to make better plans in building the environment. Through this course, students will learn the basic concepts, data sources, data issues, methodologies, and applications of spatial demography.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["ENVS 278"] }, { type: "OR", reqs: ["GEOG 281", "PLAN 281"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["ENVS 278"] }, { type: "OR", reqs: ["GDS 281", "GEOG 281", "PLAN 281"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -41574,7 +41588,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will focus on current issues at the intersection of health, planning, and the built and natural environments. Students will learn the history and evolution of both public health and urban planning professions and academic disciplines and gain an appreciation of the theories and methods used in each. Students will also learn about specific health and planning issues (e.g., air pollution, physical activity, injury, mental health) as well as how better health and health equity can be built into future cities. Students will enhance interdisciplinary collaboration skills by working with classmates across faculties on multiple activities.",
     prereqs: [
-      { type: "OR", reqs: ["PLAN 233", "GSJ 260", "ERS 253", "GEOG 325"] }
+      { type: "OR", reqs: ["PLAN 233", "HLTH 260", "GSJ 260", "ERS 253", "GEOG 325"] }
     ],
     antireqs: [],
     tags: [],
@@ -41791,7 +41805,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The development, implementation, and presentation of a response to a set of GIS related project requirements is the focus of this course. Students work in small teams to enhance and develop their abilities to work with GIS and related spatial technologies and analytical methods in an advanced project setting. The nature of the project requirements and themes varies with faculty and student strengths and interests. Projects may emphasize development of software applications, use of programming, or advanced GIS analysis methods, and draw from theme areas such as environment studies and management, human and physical geography, or planning.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["GEOG 387"] }, { type: "AND", reqs: ["PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["GDS 387", "GEOG 387"] }, { type: "OR", reqs: ["GDS 381", "GEOG 381", "PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
     ],
     antireqs: ["GEOG 481"],
     tags: [],
@@ -41837,7 +41851,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Built around a set of key issues in the management of Geographic Information Systems (GIS). Focuses on middle management concerns and covers topics including GIS needs assessment, benchmarking, the law and spatial data, spatial data warehousing, multi-user GIS modelling, and GIS application development. Uses of GIS in both public and private sector organizations are covered.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["PLAN 381"] }, { type: "AND", reqs: ["PLAN 387"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["GEOG 381", "PLAN 381"] }, { type: "OR", reqs: ["GEOG 387", "PLAN 387"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -41889,7 +41903,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "AND", reqs: ["MATH 135"] }, { type: "AND", reqs: ["MATH 145"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["MATH 225"] }, { type: "AND", reqs: ["MATH 235"] }, { type: "AND", reqs: ["MATH 245"] }] }] }
     ],
-    antireqs: ["CS 245E", "SE 212"],
+    antireqs: ["CS 245", "CS 245E", "SE 212"],
     tags: [],
     majors: ["any"],
     exclMajors: ["cs"],
@@ -42673,7 +42687,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "How do quantitative methods contribute to political science? Students will study a range of quantitative methods, with an emphasis on practical applications. The course requires only a rudimentary understanding of mathematics.",
     prereqs: [],
-    antireqs: ["ARTS 280", "BIOL 361", "ECON 221", "ENVS 278", "SDS 250A", "SDS 250R", "KIN 232", "PSYCH 292", "REC 371", "SMF 230", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 205R"],
+    antireqs: ["ARTS 280", "BIOL 361", "ECON 221", "ENVS 278", "SDS 250A", "SDS 250R", "KIN 232", "PSYCH 292", "REC 371", "SRF 230", "SMF 230", "SOC 280", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 205R"],
     tags: [],
     majors: ["any"],
     exclMajors: ["math"],
@@ -43538,7 +43552,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A course designed to introduce the student to current research and theory concerning children's social, cognitive, and physical development from infancy through childhood to early adolescence.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43551,7 +43565,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A consideration of the main variables affecting learning in the classroom with special focus upon the conditions essential to efficient learning.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43564,7 +43578,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "A consideration of the main variables affecting learning in the classroom with special focus upon the conditions essential to efficient learning.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43577,7 +43591,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "Educational issues associated with cognitive, emotional, sensory, and physical differences and challenges.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43590,7 +43604,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Variations in the meaning and significance of death and dying will be considered from a psychological perspective, with particular attention to the contexts (e.g., cultural, familial, life-span developmental) in which these variations occur.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43603,7 +43617,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "This course surveys theories and studies related to human strength and positive human functioning, with a focus on the psychological aspects of a fulfilling life. Topics include optimism, creativity, humour, resilience, wisdom, empathy, love, friendship, achievement, and happiness.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43616,7 +43630,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Psychological principles drawn from a variety of subdisciplines (e.g., social, clinical, cognitive) will be surveyed in terms of their relevance and application to the legal system. Topics may include jury selection and decision-making, eyewitness testimony, insanity defense, competency assessment, risk assessment, and attitudes toward law and the legal process.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43629,7 +43643,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course invites students to explore the predictors, variations, and consequences of spiritual experiences ranging from belief to unbelief, and from a sense of paranormal presence to mystical oneness. Students will learn to recognize both the benefits and limitations of using psychological assumptions and research tools to guide this exploration.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43642,7 +43656,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Psychological perspectives concerning definitions, causes, and consequences of institutional and personal evil, as well as symbols and interpretations of evil in both religious and secular contexts, will be considered.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43655,7 +43669,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The course focuses on the existence of and bases for sex and gender differences with emphasis on biological, psychological, and cultural issues.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43668,7 +43682,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will examine psychological and social psychological theories and empirical investigations of human sexuality.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: ["SRF 204"],
     tags: [],
@@ -43681,7 +43695,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Survey of organizational, group, and individual processes involved in work motivation, group dynamics, leadership, organizational climate, and organizational culture.",
     prereqs: [],
-    antireqs: ["AFM 280", "MSCI 211", "BUS 288W", "BUS 388W", "SCBUS 225"],
+    antireqs: ["AFM 280", "MSE 211", "MSCI 211", "BUS 288W", "BUS 388W", "SCBUS 225"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -43692,7 +43706,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the scientific study of social behaviour and social influences on behaviour. Theories and research on such topics as attitude change and persuasion, stereotypes and prejudice, conformity and obedience to authority, altruism, conflict, attraction, and love may be introduced.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43705,7 +43719,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "An introduction to the scientific study of social behaviour and social influences on behaviour. Theories and research on such topics as attitude change and persuasion, stereotypes and prejudice, conformity and obedience to authority, altruism, conflict, attraction, and love may be introduced.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43729,7 +43743,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course offers an introduction to understanding, assessing, and treating mental illness from a psychological perspective. Course material will focus on various categories of abnormal behaviour, including personality, anxiety, and mood disorders; schizophrenia; and substance abuse. Clinical methods of assessment, diagnosis, and intervention will also be considered.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43742,7 +43756,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "This course offers an introduction to understanding, assessing, and treating mental illness from a psychological perspective. Course material will focus on various categories of abnormal behaviour, including personality, anxiety, and mood disorders; schizophrenia; and substance abuse. Clinical methods of assessment, diagnosis, and intervention will also be considered.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43779,7 +43793,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course introduces the methods used to observe, quantify, summarize, and describe behaviour in empirical psychological science. Students will learn how to apply basic methodologies across the subfields of psychology, preparing them to design studies and experiments that can generate meaningful data to answer key questions in psychological science.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: ["HLTH 333", "SDS 251R", "KIN 232", "KIN 330", "REC 270", "SWREN 251R"],
     tags: [],
@@ -43794,7 +43808,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["PSYCH 291"] }
     ],
-    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "HLTH 204", "KIN 222", "KIN 232", "PSCI 214", "PSCI 314", "REC 371", "SDS 250R", "SRF 230", "LS 280", "STAT 202", "STAT 204", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
+    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "HLTH 204", "KIN 222", "KIN 232", "PSCI 214", "PSCI 314", "REC 371", "SDS 250R", "SRF 230", "SOC 280", "LS 280", "STAT 202", "STAT 204", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -43857,7 +43871,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A critical examination of the concept of learning disability and of current issues in the assessment and remediation of learning problems.",
     prereqs: [
-      { type: "OR", reqs: ["PSYCH 207", "PSYCH 211", "PSYCH 212R", "PSYCH 213R"] }
+      { type: "OR", reqs: ["PSYCH 207", "PSYCH 211", "PSYCH 212", "PSYCH 212R", "PSYCH 213R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43870,7 +43884,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "A critical examination of the concept of learning disability and of current issues in the assessment and remediation of learning problems.",
     prereqs: [
-      { type: "OR", reqs: ["PSYCH 207", "PSYCH 211", "PSYCH 212R", "PSYCH 213R"] }
+      { type: "OR", reqs: ["PSYCH 207", "PSYCH 211", "PSYCH 212", "PSYCH 212R", "PSYCH 213R"] }
     ],
     antireqs: [],
     tags: [],
@@ -43948,7 +43962,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will address theories related to problem behaviours in the classroom, the incidence and etiology of conduct problems and behavioural disorders, and the learning outcomes of children with such disorders. Special emphasis is given to research and theory related to the promotion of academic success.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "AND", reqs: ["PSYCH 212R"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "OR", reqs: ["PSYCH 212", "PSYCH 212R"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -43987,7 +44001,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "An introduction to the methods, theories, and problems in individual counselling psychology.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44014,7 +44028,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course is designed to survey major aspects of clinical psychology such as historical background, assessment and intervention models, current trends, and future directions in clinical practice.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 257R"] }
+      { type: "OR", reqs: ["PSYCH 257", "PSYCH 257R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44040,7 +44054,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The application of psychology to human resource issues in Canadian organizations. Topics will include defining and measuring job performance, job analysis, performance appraisal, recruitment, personnel selection, and training. Procedures which meet technical, professional, and legal standards will be examined.",
     prereqs: [
-      { type: "OR", reqs: ["PSYCH 101R", "PSYCH 238"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R", "PSYCH 238"] }
     ],
     antireqs: ["BUS 354W", "BUS 454W", "BUS 408W"],
     tags: [],
@@ -44064,7 +44078,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The psychology of groups and teams will address psychological processes particular to any social group situation, for example creative design teams, decision making groups, sports teams, group counselling, university clubs, and community groups. Topics include social identification and cohesion, group dynamics (e.g., social loafing, social influence, temporal dynamics, conflict management, etc.), communication in groups, creativity and brainstorming in groups, team leadership, team learning, and measuring team performance. In addition to lectures there will be discussion groups for team experiential exercises.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44077,7 +44091,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "What can psychological science contribute to our understanding of political behaviour? To answer this question we will review psychological theory and research on such topics as voter decision-making, political ideologies, issue framing and public opinion, activism in social movements, barriers to conflict resolution, leadership, multiculturalism, political extremism, and collective violence.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44090,7 +44104,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "In this course students gain an awareness and understanding of the role of culture for a range of psychological phenomena, including psychological dimensions along which cultures vary (e.g., behaviours, cognition, emotion, motivation, personality), as well as the implications for interacting with people within and across societies. Students will examine theoretical, methodological, and ethical issues in cultural psychology in light of the current literature.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }
     ],
     antireqs: ["PSYCH 349R", "SWREN 349R"],
     tags: [],
@@ -44103,7 +44117,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "In this course students gain an awareness and understanding of the role of culture for a range of psychological phenomena, including psychological dimensions along which cultures vary (e.g., behaviours, cognition, emotion, motivation, personality), as well as the implications for interacting with people within and across societies. Students will examine theoretical, methodological, and ethical issues in cultural psychology in light of the current literature.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }
     ],
     antireqs: ["PSYCH 349R", "SWREN 349R"],
     tags: [],
@@ -44116,7 +44130,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines how people make sense of their social world: how they perceive, represent, interpret, and remember information about themselves and about other individuals and groups. Topics include representation, recall, and use of social knowledge, controllability of thought processes, effects of feelings and desires, stereotype activation and use, and cultural influences.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44129,7 +44143,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A psychological analysis of social interaction and the dynamics of close relationships.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }
     ],
     antireqs: ["SRF 306"],
     tags: [],
@@ -44142,7 +44156,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "A psychological analysis of social interaction and the dynamics of close relationships.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }
     ],
     antireqs: ["SRF 306"],
     tags: [],
@@ -44155,7 +44169,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course reviews social psychological theory and research on intergroup relations: how groups of people and people from different groups interact. It examines stereotyping, prejudice, and discrimination (e.g., racism, sexism, ageism, weight, or sexual prejudice) from both majority and minority perspectives. It also discusses implications for promoting intergroup trust, reducing inequality, and resolving real-world conflict.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44168,7 +44182,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course addresses the science of measuring and explaining patterned individual differences in behaviour, including temperaments and traits; values, goals, and personal strivings; and meaning systems and self-narratives. Topics include behavioural, physiological, genetics, and cultural studies of personality; continuity and change in personality over the lifespan; and personality disorders.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44181,7 +44195,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "This course addresses the science of measuring and explaining patterned individual differences in behaviour, including temperaments and traits; values, goals, and personal strivings; and meaning systems and self-narratives. Topics include behavioural, physiological, genetics, and cultural studies of personality; continuity and change in personality over the lifespan; and personality disorders.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44194,7 +44208,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "What does it mean to \"be good\"? How does one \"do good\"? What makes \"doing good\" easier or harder? This course examines (1) the biological and psychosocial foundations of prosocial behaviour and (2) associated facilitators and obstacles at both interpersonal and organizational levels. Topics may include empathy, social responsibility, volunteerism, community intervention, activism, and heroism.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44207,7 +44221,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The objective of the course is to consider human and animal behaviour from a Darwinian evolutionary perspective. Topics will include habitat selection and predator avoidance, sexual selection and mating systems, social behaviour, aggression, and evolutionary perspectives in perception and cognition.",
     prereqs: [
-      { type: "OR", reqs: ["PSYCH 207", "PSYCH 253R", "PSYCH 261"] }
+      { type: "OR", reqs: ["PSYCH 207", "PSYCH 253", "PSYCH 253R", "PSYCH 261"] }
     ],
     antireqs: [],
     tags: [],
@@ -44231,7 +44245,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course is intended to increase the awareness and understanding of the impact of the environment on human behaviour and experience. Topics to be discussed include territoriality and crowding, environment cognition, the psychology of public spaces, the influence of digital and social media on environment perception, and the impact of urban design on mental health. The course will include both lectures and interactive activities.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44255,7 +44269,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course surveys major developments and personalities in the field of psychology, starting with Wundt's founding of the world's first laboratory for experimental psychology in 1879. By comparing the important movements of structuralism, functionalism, behaviourism and gestaltism, the course evaluates the ideas that continue to provide the basis for modern research and practice in psychology. It will be of interest to those wanting a broader perspective on the field of scientific psychology or the history of science, or those planning a career in psychology.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 101R"] }
+      { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -44268,8 +44282,8 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Topics explore social science research methods in psychology. Consult School of Psychology listings for upcoming topics, which may include naturalistic observation, factorial experiment design, behavioural coding, survey/questionnaire construction, interviewing, and/or linguistic analysis. Activities may include research proposals, group and/or individual projects (e.g., lab experience, data collection), research reports, critiques of published/proposed research, and student presentations.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "AND", reqs: ["PSYCH 257R"] }] },
-      { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 238"] }, { type: "AND", reqs: ["PSYCH 253R"] }] },
+      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "OR", reqs: ["PSYCH 257", "PSYCH 257R"] }] },
+      { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 238"] }, { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: ["PSYCH 393", "PSYCH 395", "PSYCH 397", "PSYCH 399"],
@@ -44352,7 +44366,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Current research methods and procedures employed in social psychology research are covered. Activities may include research proposals, group and/or individual projects (e.g., 'hands on' lab experience and data collection), research reports, critiques of published and proposed research, individual and/or group presentations.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] },
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: ["PSYCH 389", "PSYCH 393", "PSYCH 397", "PSYCH 399"],
@@ -44380,7 +44394,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Current research methods and procedures employed in personality and/or clinical psychology research are covered. Activities may include research proposals, group and/or individual projects (e.g., \"hands on\" lab experience and data collection), research reports, critiques of published and proposed research, individual and/or group presentations.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 257R"] }, { type: "AND", reqs: ["PSYCH 323R"] }] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["PSYCH 257", "PSYCH 257R"] }, { type: "AND", reqs: ["PSYCH 323R"] }] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: ["PSYCH 389", "PSYCH 393", "PSYCH 395", "PSYCH 399"],
@@ -44419,7 +44433,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Current research methods and procedures employed in industrial/organizational psychology are covered. Activities may include research proposals, group and/or individual projects (e.g., \"hands on\" lab experience and data collection), research reports, critiques of published and proposed research, individual and/or group presentations.",
     prereqs: [
-      { type: "OR", reqs: ["PSYCH 238", "PSYCH 253R", "PSYCH 339", "AFM 280", "MSCI 211"] },
+      { type: "OR", reqs: ["PSYCH 238", "PSYCH 253", "PSYCH 253R", "PSYCH 339", "AFM 280", "MSE 211", "MSCI 211"] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: ["PSYCH 389", "PSYCH 393", "PSYCH 395", "PSYCH 397"],
@@ -44470,7 +44484,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["PSYCH 238", "PSYCH 338", "AFM 280", "MSE 211", "SCBUS 225"] }
     ],
-    antireqs: ["PSYCH 238", "AFM 280", "MSCI 211", "SCBUS 225", "PACS 323", "LS 319"],
+    antireqs: ["PSYCH 238", "AFM 280", "MSE 211", "MSCI 211", "SCBUS 225", "PACS 323", "LS 319"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -44481,9 +44495,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "Students in this course will learn how brief psychological exercises can improve outcomes and foster equity in areas such as school achievement, well-being, intergroup relations, and health. Students will investigate theories behind these psychological interventions, and when and why they are successful. Students will incorporate research methodology to test interventions' effectiveness into their own psychological intervention designs.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] },
-      { type: "OR", reqs: [{ type: "AND", reqs: ["ISS 250R"] }, { type: "AND", reqs: ["PSYCH 292"] }] },
-      { type: "OR", reqs: [{ type: "AND", reqs: ["ISS 251R"] }, { type: "AND", reqs: ["PSYCH 291"] }] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SDS 250R", "ISS 250R"] }, { type: "AND", reqs: ["PSYCH 292"] }] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SDS 251R", "ISS 251R"] }, { type: "AND", reqs: ["PSYCH 291"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -44496,7 +44510,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An interdisciplinary discussion of central issues concerned with mind and intelligence such as representation, meaning, inference, and consciousness.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 256"] }
+      { type: "OR", reqs: ["PHIL 256", "PSYCH 256"] }
     ],
     antireqs: [],
     tags: [],
@@ -44509,9 +44523,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "This course focuses on the life cycle of close adult relationships, ranging from the stages of initial attraction and development of an attachment, to growth and maintenance of the relationship, to conflict and dissolution. Students explore contemporary theory and research to understand the basic processes involved in intimate relationships and apply this knowledge to strengthening relationships in diverse contexts.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] },
-      { type: "OR", reqs: [{ type: "AND", reqs: ["ISS 250R"] }, { type: "AND", reqs: ["PSYCH 292"] }] },
-      { type: "OR", reqs: [{ type: "AND", reqs: ["ISS 251R"] }, { type: "AND", reqs: ["PSYCH 291"] }] }
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SDS 250R", "ISS 250R"] }, { type: "AND", reqs: ["PSYCH 292"] }] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SDS 251R", "ISS 251R"] }, { type: "AND", reqs: ["PSYCH 291"] }] }
     ],
     antireqs: ["PSYCH 459"],
     tags: [],
@@ -44563,7 +44577,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Topics reflect current issues in educational psychology. Consult the School of Psychology listings for the upcoming topics. Activities may include oral presentations, class discussions, individual and/or group projects, and written assignments.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 212R"] },
+      { type: "OR", reqs: ["PSYCH 212", "PSYCH 212R"] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: [],
@@ -44577,7 +44591,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Topics reflect current issues in social psychology. Consult the School of Psychology listings for the upcoming topics. Activities may include oral presentations, class discussions, individual and/or group projects, and written assignments.",
     prereqs: [
-      { type: "AND", reqs: ["PSYCH 253R"] },
+      { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: [],
@@ -44591,7 +44605,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Topics reflect current issues in personality and clinical psychology. Consult the School of Psychology listings for the upcoming topics. Activities may include oral presentations, class discussions, individual and/or group projects, and written assignments.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 257R"] }, { type: "AND", reqs: ["PSYCH 323R"] }] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["PSYCH 257", "PSYCH 257R"] }, { type: "AND", reqs: ["PSYCH 323R"] }] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: [],
@@ -44619,7 +44633,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course covers social psychological theories of close relationships with emphasis on reading and discussion of original empirical articles. Topics may include attraction, partner selection, trust and power, attachment, communications, conflict, intimacy, and relationship maintenance and dissolution. Student roles include presenting articles, leading discussions, and submitting a written research proposal.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 354R"] }, { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 253R"] }, { type: "AND", reqs: ["SRF 306"] }] }] },
+      { type: "OR", reqs: [{ type: "OR", reqs: ["PSYCH 354", "PSYCH 354R"] }, { type: "AND", reqs: [{ type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }, { type: "AND", reqs: ["SRF 306"] }] }] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: ["PSYCH 448R", "PSYCH 455"],
@@ -44647,7 +44661,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Consult the School of Psychology listings for the upcoming topics. Content may involve personnel (e.g., employee selection and appraisal) and/or organizational topics (groups/teams, justice, leadership, motivation, organizational culture, or organizational change). Activities may include oral presentations, class discussions, individual and/or group projects, and written assignments.",
     prereqs: [
-      { type: "OR", reqs: ["PSYCH 238", "AFM 280", "MSCI 211"] },
+      { type: "OR", reqs: ["PSYCH 238", "AFM 280", "MSE 211", "MSCI 211"] },
       { type: "AND", reqs: ["PSYCH 391"] }
     ],
     antireqs: [],
@@ -44701,7 +44715,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Emergent literacy refers to the knowledge and skills children acquire from birth on through the preschool years that are important to the development of literacy (reading and writing). Students will learn about emergent literacy via a once-weekly seminar component and a once-weekly unpaid practicum placement at a local elementary public school where students will have the opportunity to read one-on-one with children who are at the beginning stages of reading. The practicum component will involve a commitment of up to 30 hours during the formal lecture period. Students wishing to enter the course must obtain a police check prior to the second week of classes. Transportation to the apprenticeship/volunteer setting is the student's responsibility. Please review the course application form for information on safety for students on unpaid work placement and insurance responsibilities. Course application forms and further details are available on the Psychology undergraduate website. Paid or volunteer positions that are obtained outside the context of this course are not eligible for credit in this course.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "AND", reqs: ["PSYCH 212R"] }, { type: "AND", reqs: ["PSYCH 291"] }, { type: "AND", reqs: ["PSYCH 292"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "OR", reqs: ["PSYCH 212", "PSYCH 212R"] }, { type: "AND", reqs: ["PSYCH 291"] }, { type: "AND", reqs: ["PSYCH 292"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -44729,9 +44743,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Topics cover practical applications of theory and research in one or more of the six areas of psychology. This course is a capstone experience for Arts psychology students. Students will learn to apply their knowledge of psychology, engage in integrative thinking and problem solving, build and enhance personal relationships, demonstrate effective communication and presentation skills, and interact effectively with others in this seminar-style class. They will also participate in experiential learning exercises. Consult School of Psychology listings for upcoming topics. Topics may include applications of psychology to health, well-being, education, management, marketing, intimate relationships, systems design, community organizing, conflict resolution, communications.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "AND", reqs: ["PSYCH 257R"] }, { type: "AND", reqs: ["PSYCH 291"] }, { type: "AND", reqs: ["PSYCH 292"] }] },
+      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 211"] }, { type: "OR", reqs: ["PSYCH 257", "PSYCH 257R"] }, { type: "AND", reqs: ["PSYCH 291"] }, { type: "AND", reqs: ["PSYCH 292"] }] },
       { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 207"] }, { type: "AND", reqs: ["PSYCH 261"] }] },
-      { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 238"] }, { type: "AND", reqs: ["PSYCH 253R"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["PSYCH 238"] }, { type: "OR", reqs: ["PSYCH 253", "PSYCH 253R"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -45173,7 +45187,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course is a continuation of GRK102/RCS102 and to expand students' experience of reading and translating Greek texts. Students will engage with longer passages of adapted and unadapted texts, thereby consolidating their theoretical and practical understanding of grammar and internalize conventional translation techniques. Students also will strengthen their ability to master linguistic problems systematically. Students will complete the study of ancient Greek grammar on the basis of the course book and thus be prepared to read and translate Greek authors in GRK202/RCS224, and further studies.",
     prereqs: [
-      { type: "AND", reqs: ["RCS 102"] }
+      { type: "OR", reqs: ["GRK 102", "RCS 102"] }
     ],
     antireqs: [],
     tags: [],
@@ -45463,7 +45477,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines the nature of religion, spirituality, and non-religion in society and their impact on many aspects of social and political life in North America and Europe. We will also consider how religion, spirituality, and non-religion can be sources of social stability and peace as well as of social change and conflict.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -45520,7 +45534,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines how religion has been a central concern and inspiration for filmmakers and how popular films have informed and shaped our understanding of religion.",
     prereqs: [],
-    antireqs: ["FINE 270", "RS 270R"],
+    antireqs: ["FINE 270", "RCS 270R", "RS 270R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -46164,7 +46178,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines sport in modern societies and the distinctive features of Canadian sport. Attention is directed to the relationship between sport and other institutions, including the economy and political system. Contemporary issues, including racial and gender inequality and controversies over violence and drugs are also considered.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["HEALTH 107"] }, { type: "AND", reqs: ["SOC 101R"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["AHS 107", "HEALTH 107"] }, { type: "OR", reqs: ["SOC 101", "SOC 101R"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -46441,7 +46455,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to individual and population aging. Topics discussed include: aging from a historical and comparative perspective; aging in subcultures; aging and the social structure; aging and social processes; aging and the environment; work and retirement; and aging and leisure patterns.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["HEALTH 107"] }, { type: "AND", reqs: ["GSJ 101"] }, { type: "AND", reqs: ["GSJ 102"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "OR", reqs: ["AHS 107", "HEALTH 107"] }, { type: "AND", reqs: ["GSJ 101"] }, { type: "AND", reqs: ["GSJ 102"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -47236,7 +47250,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "In this introductory level statistics course students will learn when and how to apply basic principles in the collection, manipulation, presentation, and analysis of numerical social science data. Students will build capacity to be informed consumers of quantitative and hypothesis testing information in social science research.",
     prereqs: [],
-    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "GBDA 205", "KIN 232", "SOC 280", "PSYCH 292", "REC 371", "SRF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241"],
+    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "GBDA 205", "KIN 232", "LS 280", "SOC 280", "PSYCH 292", "REC 371", "SRF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -47247,7 +47261,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "This course provides students with a fundamental grounding in social science research. Students will examine various conceptual and practical approaches to planning research and learn to apply both qualitative and quantitative methods to investigating social science research questions.",
     prereqs: [],
-    antireqs: ["SOC 221", "PSYCH 291", "SMF 220"],
+    antireqs: ["LS 221", "SOC 221", "PSYCH 291", "SRF 220", "SMF 220"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -47324,7 +47338,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "This course examines interdisciplinary approaches (sociological, developmental, psychological, critical, sociocultural perspectives) to identity formation, development, and maintenance. Relevant theories, literature, and research will showcase diverse approaches to understanding social and cultural factors that impact identity formation.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["PSYCH 101R"] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "OR", reqs: ["PSYCH 101", "PSYCH 101R"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -47350,7 +47364,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "Engaging in histories, stories, language, and media, this course examines how qualitative research can support movements for social change. Students will learn how to conduct research and evaluations through a humanizing approach and have opportunities to participate in diverse research environments while reflecting on their positionalities and identities as researchers.",
     prereqs: [
-      { type: "AND", reqs: ["ISS 251R"] }
+      { type: "OR", reqs: ["SDS 251R", "ISS 251R"] }
     ],
     antireqs: ["LS 322", "SOC 322"],
     tags: [],
@@ -47642,7 +47656,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "This seminar emphasizes community relationships and applied learning in its pedagogy and practice using social justice informed research methods. Focusing on collaboration, communication, project facilitation, and problem solving, students will engage in practice-based learning in a community setting that addresses real-world issues.",
     prereqs: [
-      { type: "OR", reqs: ["ISS 251R", "SOC 221", "PSYCH 291", "HLTH 205", "REC 373"] }
+      { type: "OR", reqs: ["SDS 251R", "ISS 251R", "LS 221", "SOC 221", "PSYCH 291", "HLTH 205", "REC 373"] }
     ],
     antireqs: [],
     tags: [],
@@ -47793,7 +47807,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the fundamentals of operating system function, and implementation. Topics include concurrency, synchronization, processes, threads, scheduling, memory management, file systems, device management, and security.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["CS 240E"] }, { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }, { type: "AND", reqs: ["ECE 222"] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }, { type: "AND", reqs: ["ECE 222"] }] }
     ],
     antireqs: ["CS 350", "ECE 254", "MTE 241"],
     tags: [],
@@ -47819,7 +47833,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students undertake a substantial customer-driven group project as part of the SE390/490/491 design-project sequence covering all major phases of the software-engineering lifecycle. Lectures describe expectations and project-planning fundamentals. Students form groups, decide on a project concept, complete a project-approval process, develop high-level requirements for the project, perform a risk assessment, develop a test plan, and complete a first-iteration prototype. Social, legal, and economic factors are considered.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["CS 240E"] }, { type: "OR", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }] }
+      { type: "AND", reqs: [{ type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }] }
     ],
     antireqs: [],
     tags: [],
@@ -47854,7 +47868,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduces students to the requirements definition phase of software development; models, notations, and processes for software requirements, identification, representation, analysis, and validation. Cost estimation from early documents and specifications. Students undertake a substantial customer-driven group project as part of SE490/SE491 design-project sequence covering all major phases of the software engineering life cycle; they decide on a project concept, complete a project-approval process, and develop high-level requirements for the project using all the tools covered in the course. Social, legal, and economic factors are considered.",
     prereqs: [
-      { type: "OR", reqs: ["CS 246E", "CS 247", "ECE 250", "MSCI 342", "SYDE 322"] }
+      { type: "OR", reqs: ["CS 246", "CS 246E", "CS 247", "ECE 250", "MSE 342", "MSCI 342", "SYDE 322"] }
     ],
     antireqs: ["CS 445", "ECE 451"],
     tags: [],
@@ -47867,7 +47881,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduces students to the design, implementation, and evolution phases of software development. Software design processes, methods, and notation. Implementation of designs. Evolution of designs and implementations. Management of design activities.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }
     ],
     antireqs: ["CS 446", "ECE 452"],
     tags: [],
@@ -47880,7 +47894,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Introduces students to systematic testing of software systems. Software verification, reviews, metrics, quality assurance, and prediction of software reliability and availability. Related management issues.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["CS 246", "CS 246E"] }, { type: "AND", reqs: ["CS 247"] }] }
     ],
     antireqs: ["CS 447", "ECE 453"],
     tags: [],
@@ -48392,7 +48406,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "This course brings together the diverse strands that constitute the student's learning and experience in required as well as elective courses of Studies in Islam. Exploring Islam in a variety of contexts, the approach is interdisciplinary and integrative.",
     prereqs: [
       { type: "AND", reqs: ["SI 121R"] },
-      { type: "OR", reqs: ["SI 221R", "RS 221"] },
+      { type: "OR", reqs: ["SI 221R", "RCS 221", "RS 221"] },
       { type: "OR", reqs: ["SI 250R", "MEDVL 250R", "SI 251R", "MEDVL 251R"] }
     ],
     antireqs: [],
@@ -48439,7 +48453,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the sociological perspectives on marriage and the family in urban-industrial societies. Special attention is given to marriage and the family in Canada. Comparisons with U.S. and Britain will be undertaken.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48452,7 +48466,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will examine the substance of victimization: the scientific study of victims, the process, etiology, and consequences of victimization. Topics will include victims and politics, the victims' movement, victim-precipitation, the victimization of women, and family violence.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48465,7 +48479,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of the nature and function of sociological theory and the types of theory that founded the discipline in the 19th and early 20th centuries.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48478,7 +48492,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "The social definitions of adolescence in cross-cultural and historical perspective. Social roles of adolescents in the institutional structures of urban-industrial societies with special emphasis on the family, education, and the economy. The relationship of adolescents' social roles to processes of social change and stability.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48491,7 +48505,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The specific social problems discussed will vary but will include problems of well-being, problems of inequality and power, and problems related to modernization.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48504,7 +48518,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The focus of this course is on the sociological study of education in Canadian society. This course applies classical and contemporary theoretical approaches to study education systems and the relationship between school and society.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48517,7 +48531,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "The focus of this course is on the sociological study of education in Canadian society. This course applies classical and contemporary theoretical approaches to study education systems and the relationship between school and society.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48530,7 +48544,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines sport in modern societies and the distinctive features of Canadian sport. Attention is directed to the relationship between sport and other institutions, including the economy and political system. Contemporary issues, including racial and gender inequality and controversies over violence and drugs are also considered.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48543,7 +48557,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to the central role of surveillance in shaping power relations and knowledge across a range of social and cultural contexts. Foundational historical, theoretical, and empirical texts that define the field of surveillance studies will be explored.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
     ],
     antireqs: ["LS 203", "LEC 001", "LEC 041", "SOC 230"],
     tags: [],
@@ -48556,9 +48570,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introductory survey of the research techniques commonly employed by sociologists, criminologists, and legal studies researchers. The formulation of research designs appropriate to various kinds of intellectual problems in social science is stressed.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
-    antireqs: ["SDS 251R", "PSYCH 291", "SMF 220", "SWREN 251R"],
+    antireqs: ["SDS 251R", "PSYCH 291", "SRF 220", "SMF 220", "SWREN 251R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -48569,7 +48583,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A systematic analysis and criticism is presented of biological, psychological, psychoanalytical, and sociological theories of juvenile delinquency. Attention is given to statistics and contemporary research with special emphasis on the distribution and types of delinquent subcultures.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48582,7 +48596,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The deviance-making process is examined in a variety of social contexts. This course examines the emergence of rules and control agencies, the processes by which people become involved in deviant activities, and the contingencies affecting their careers as deviants.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48595,7 +48609,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "The deviance-making process is examined in a variety of social contexts. This course examines the emergence of rules and control agencies, the processes by which people become involved in deviant activities, and the contingencies affecting their careers as deviants.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48608,7 +48622,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 1,
     description: "In this course students will delve into the foundations of poverty in Canadian society. From historical roots to contemporary manifestations, students will gain a comprehensive knowledge of how poverty is socially understood and the wide-ranging disparities it generates. Students will critically analyze the various stakeholders involved in designing and influencing poverty-related programs and policies, as well as the main approaches to addressing poverty.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48621,7 +48635,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of the major theories of crime causation and their implications for the development of social policy. Both historical and contemporary theories will be discussed.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48634,7 +48648,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Decisions to process offenders and the role of social factors in the Canadian criminal justice system are critically examined. Focal issues include police discretion, the legal profession, and prison systems.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48647,7 +48661,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Sociological analysis of research and theory on selected criminal activities. Motivation, modus operandi, and the social characteristics of offenders will be examined in relation to such specific crimes as drug and sexual offenses, theft, robbery, murder, organized crime, and/or other criminal activities.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48660,7 +48674,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An in-depth analysis of research in selected topics in sociology.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48673,7 +48687,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines how forms of society influence technological developments and, reciprocally, how society is influenced by technology. It covers such topics as the de-skilling of work, technocracy, communications technology, and cyberspace, from an historical perspective, looking for the unifying features of technologies ranging from Stone Age tools to the microprocessor.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48686,7 +48700,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course offers an introduction to the study of terrorism, with a primary focus on sociological approaches. The course examines the history, causes, and diversity of forms of terrorist groups and the process of radicalization, suicide terrorism, and some aspects of the counter-terrorism response of states.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48699,7 +48713,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course is an introduction to the study of work and occupations including labour market trends, professions and the professionalization process, how work is experienced, balancing work and family, and the impact of work on lifestyles, leisure, and retirement.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48712,7 +48726,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course discusses health, illness, and the distribution of disease in society. It introduces concepts such as social determinants of health, population health, and culturally competent care. The strength and the limitations of the Canadian health care system will be examined through a sociological lens.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48725,7 +48739,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of sociological research and theory in the field of mental disorders particularly as they apply to issues of law and social control. Topics include mental health legislation, the medical model of mental \"illness,\" the epidemiology of mental disorder, family processes and psychiatric hospitalization, public attitudes and social stigma, and specific forms of mental disorder.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48738,7 +48752,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Through the analysis of multiple aspects of city life, this course examines the larger question of a city's uniqueness, identity, and culture. Approaches may include case studies, comparative analyses, and theoretical accounts of city life.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48764,7 +48778,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Relations between different racial and cultural groups, analysis of majority-minority group status with special reference to Canada.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48777,7 +48791,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines the nature of religion, spirituality, and non-religion in society and their impact on many aspects of social and political life in North America and Europe. We will also consider how religion, spirituality, and non-religion can be sources of social stability and peace as well as of social change and conflict.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48801,7 +48815,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of select criminal organizations in North America. Particular attention will be given to the social history of \"the mafia\" and the development of legal tools for policing criminal organizations. Additional themes for discussion include enterprise and economic crimes, corruption, and the role of women in organized crime.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48814,7 +48828,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines different international migration flows, including irregular immigration, refugees and asylum seekers, and low- and high-skilled labourers. Drawing on migration theories, it critically examines why people move, how states respond to different flows, and how migration controls intersect with gender, race, class, and nationality.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48838,9 +48852,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A basic course in statistics used in social science research including sampling, central tendency, probability, and covariance, as illustrated in specifically sociological and criminological data.",
     prereqs: [
-      { type: "OR", reqs: ["LS 101", "SOC 101R"] }
+      { type: "OR", reqs: ["LS 101", "SOC 101", "SOC 101R"] }
     ],
-    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SMF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
+    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SRF 230", "SMF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -48864,7 +48878,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "In this course students will explore the complexities of media messages about crime and criminalization. Topics students will address in course materials, assignments, and group exchanges may include news reporting of crime, representations of race and crime, moral panics, signal crimes, the \"true crime\" genre, activist media strategies, social media, as well as surveillance and social control through media.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48877,7 +48891,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to privacy as a socio-legal concept and to major debates surrounding privacy in contemporary contexts. National and international frameworks for the regulation of privacy will be examined and may include analysis of major cases in privacy law.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -48890,7 +48904,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of theories of juvenile justice, juvenile law, and the structure and operations of juvenile systems, especially in Canada.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 222"] }
+      { type: "OR", reqs: ["LS 222", "SOC 222"] }
     ],
     antireqs: [],
     tags: [],
@@ -48903,7 +48917,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students will examine and address problems arising from the interplay between educational institutions and the forces of rapid social change in contemporary society including globalization, rapid technological change, demographic change, stratification and inequality, and more. Students will consider how educational experiences and outcomes vary by race, gender, class and other social identities and determinants. Students will analyze the changing experiences of learners and instructors in private, public, and higher education as well as the social dimensions of newer learning theories and programs.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48916,7 +48930,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A survey of applications of the concept of the network in studying social structures. Examples will be drawn from diverse areas, such as interpersonal relations, community studies, social support, interorganizational relations, elites, deviant groups, etc.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48929,7 +48943,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of the social character of the development of science and the production of scientific knowledge. Specific topics will include defining science, cultural influences on the rise of science, the social nature of scientific institutions, selective bias in scientific procedures, and the social construction of scientific facts.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48956,7 +48970,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "In this course students will develop a sociological lens to examine the intersection of technology and digital cultures. Students will unpack and problematize key terms, ideas, and discourse associated with digital cultures. Learning outcomes include examining how popular technology discourse both structures social action and obscures underlying relations of power and inequality. Sample topics students will work on include critical investigations of \"smart\" technologies and cities, online communities, maker cultures, sharing and platform societies, as well as automation and gig work.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48969,7 +48983,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Despite the commonly held belief that sexuality is nothing more than \"doing what comes naturally,\" cultural definitions, including prohibitions against specific forms of conduct, impinge upon the most private or intimate of acts. This course examines the social construction and control of sexuality through law.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -48982,7 +48996,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "A critical criminological and sociological examination of theories and practices of punishment. This course will examine transformations in penal theory, penal management, and penal institutions and their social and policy implications.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49008,7 +49022,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of the causes and impact of the illegal traffic in goods and services in Canada and internationally. Topics may include human trafficking, trade in illicit drugs and weapons, money laundering and financing of terror, and the relationship between trafficking and state political violence.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49021,7 +49035,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The course examines the relationship between the framing of (in)security and policing as a dominant approach to govern risk in our modern era. Topics may include the policing of political protest, the Anthropocene, and the Internet. Students will analyze what's at stake with the diffusion of security in social life.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: ["SOC 330", "LEC 001", "LS 330"],
     tags: [],
@@ -49034,7 +49048,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students will learn in-depth about a selected topic in sociology. See School of Social, Political and Historical Research for current offerings.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49071,7 +49085,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The analysis of varieties of social movements and their relationships to social organization and social change.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49084,7 +49098,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course explores theoretical perspectives and empirical studies on development and the related field of migration studies. Specific themes may include history and colonialism, seasonal and labour migration, forced migration, immigration policies and their social and economic implications, and transnationalism and diasporas.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49097,7 +49111,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An introduction to individual and population aging. Topics discussed include: aging from a historical and comparative perspective; aging in subcultures; aging and the social structure; aging and social processes; aging and the environment; work and retirement; and aging and leisure patterns.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49110,7 +49124,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course will examine health care systems around the world from a sociological perspective. Students will utilize health care system evaluation criteria to examine different nations' health care models, including health care delivery and financing. Students will also learn how to apply some introductory research methods for health care systems studies.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49123,7 +49137,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "An examination of contemporary parent-child relations in terms of a reconceptualization of power. Special attention will be given to contemporary interpretive (e.g., hermeneutic) approaches to a reformulation of the relation between power and action.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49136,7 +49150,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines how our contemporary concern with community is connected with the rise of modern society and the development of the urban-rural debate. Our anxieties about community will be shown to be connected to our anxieties about family. Special attention will be given to the interpretive approach to these issues.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49149,7 +49163,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Through the study of current events in North America, students will examine key theoretical frameworks and questions in the sociology of law. Topics may include the contradictory role law plays in both resolving and exacerbating social inequalities, the persistence of racism, sexism, and other forms of marginalization despite the successes of progressive civil and human rights movements, and controversies surrounding the administration of criminal justice. In examining these questions, students will engage with ideas, arguments, and strategies within socio-legal scholarship and will learn to recognize the strengths and limitations of the law to address social problems.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["SOC 101", "SOC 101R"] }, { type: "AND", reqs: ["LS 101"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -49173,7 +49187,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Ethnomethodology is a study of the methods and practices people use to produce and recognize social actions. Topics may include greetings, the sex/gender distinction, science and common sense, breaching experiments, and jury deliberation.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49199,7 +49213,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The societal context of policing, courts, and corrections is examined to understand how social control and the law are used in the criminal justice system. Special emphasis is placed on the socio-economic, legal, political, and situational environment that shapes responses to different categories of offenders and offences.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49225,7 +49239,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "In this course, students will examine historical and contemporary celebrity through a sociological lens. More specifically, students will apply sociological theory to the study of ¿traditional¿ and contemporary social media fame and celebrity. By considering factors such as technological change and capitalism, students will gain a comprehensive understanding of how fame and celebrity have come to occupy a central role in our social lives.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: ["SOC 330"],
     tags: [],
@@ -49468,7 +49482,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "In this seminar course, students will have the opportunity to learn about a particular topic in the area of sociology or an interdisciplinary field. Students will gain in-depth analysis skills in this selected area of research.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: [],
     tags: [],
@@ -49536,7 +49550,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This seminar examines the relation between well-being, culture, alcohol consumption, and regulation from an interpretive focus. Topics addressed may include health, Alcoholics Anonymous, addiction vs. dependence, prohibition, and social discourses around alcohol consumption.",
     prereqs: [
-      { type: "AND", reqs: ["SOC 101R"] }
+      { type: "OR", reqs: ["SOC 101", "SOC 101R"] }
     ],
     antireqs: ["SOC 430"],
     tags: [],
@@ -50322,9 +50336,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course provides an interdisciplinary overview of the philosophical, theoretical, and practical foundations of research methods used in the social sciences and humanities to study sexualities, relationships, and families. Students will learn about both qualitative and quantitative methods, the role of theory in research, and ethical issues pertaining to research. Students will acquire foundational skills for constructing research proposals and becoming critical consumers of research.",
     prereqs: [
-      { type: "OR", reqs: ["SMF 101", "SMF 204", "PSYCH 236"] }
+      { type: "OR", reqs: ["SRF 101", "SMF 101", "SRF 204", "SMF 204", "PSYCH 236"] }
     ],
-    antireqs: ["PSCI 315", "PSYCH 291", "SDS 251R", "LS 221", "SWREN 251R"],
+    antireqs: ["PSCI 315", "PSYCH 291", "SDS 251R", "SOC 221", "LS 221", "SWREN 251R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -50335,9 +50349,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course introduces the basics of statistics commonly used in the social sciences for the study of sexualities, relationships, and families. Students will learn about the fundamental components, logic, execution, current debates, and best practices related to basic descriptive and inferential statistics. They will learn to read, understand, and interpret statistics, as well as become critical consumers of statistics. They will develop the skills to conduct quantitative analyses using statistical software and write a quantitative research paper.",
     prereqs: [
-      { type: "OR", reqs: ["SMF 101", "SMF 204", "PSYCH 236"] }
+      { type: "OR", reqs: ["SRF 101", "SMF 101", "SRF 204", "SMF 204", "PSYCH 236"] }
     ],
-    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
+    antireqs: ["ARTS 280", "ECON 221", "ENVS 278", "PSCI 314", "PSYCH 292", "REC 371", "SDS 250R", "SOC 280", "LS 280", "STAT 202", "STAT 206", "STAT 211", "STAT 221", "STAT 231", "STAT 241", "SWREN 250R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -50372,7 +50386,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["SRF 101", "SRF 204", "PSYCH 236"] }
     ],
-    antireqs: ["SWREN 220R"],
+    antireqs: ["SOCWK 220R", "SWREN 220R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -50409,9 +50423,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students will examine theories and research to understand the dynamics of interpersonal and intimate relationships. Through examining topics such as attraction, commitment, love, trust, communication, and dissolution, students will expand and deepen their understanding of various theoretical and empirical perspectives about relationships. Students will continue to develop and build on their oral and written capacities to bridge the gap between research, theory, and praxis in understanding and articulating the implications for intimate relationships.",
     prereqs: [
-      { type: "OR", reqs: ["SRF 101", "PSYCH 253R"] }
+      { type: "OR", reqs: ["SRF 101", "PSYCH 253", "PSYCH 253R"] }
     ],
-    antireqs: ["PSYCH 354R"],
+    antireqs: ["PSYCH 354", "PSYCH 354R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -50422,7 +50436,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Families and close relationships are among the most important and valued human experiences, but they can also be the source of much conflict and pain. Students will build their knowledge as they consider the role that conflict plays in close relationships, with a focus on topics such as family of origin, emotions, power, third-party interventions, breakdown of relationships, conflict styles, and conflict resolution.",
     prereqs: [
-      { type: "OR", reqs: ["SRF 101", "PSYCH 253R"] }
+      { type: "OR", reqs: ["SRF 101", "PSYCH 253", "PSYCH 253R"] }
     ],
     antireqs: [],
     tags: [],
@@ -50436,7 +50450,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "In this course students will learn and engage with modern and postmodern therapeutic approaches to working clinically within relational contexts (e.g., family, romantic, other relationship configurations). This course emphasizes systemic thinking, cultural sensitivity, social justice, and anti-oppressive practices in therapeutic settings. Through experiential assignments/activities students will apply theory to practice and explore ethical implications associated with doing clinical work.",
     prereqs: [
       { type: "AND", reqs: ["SRF 208"] },
-      { type: "OR", reqs: ["SRF 301", "SWREN 220R"] }
+      { type: "OR", reqs: ["SRF 301", "SOCWK 220R", "SWREN 220R"] }
     ],
     antireqs: [],
     tags: [],
@@ -50450,7 +50464,7 @@ export const RAW_COURSES: RawCourse[] = [
     description: "This course will give students the opportunity to critically integrate various therapeutic approaches and clinical issues when working with sexuality-related concerns. Research and theoretical issues in the field of sex therapy will be discussed and applied to clinical contexts. The applied focus enables students to connect clinical theory and ethical issues to practice.",
     prereqs: [
       { type: "AND", reqs: ["SRF 208"] },
-      { type: "OR", reqs: ["SRF 301", "SWREN 220R"] }
+      { type: "OR", reqs: ["SRF 301", "SOCWK 220R", "SWREN 220R"] }
     ],
     antireqs: [],
     tags: [],
@@ -50536,9 +50550,9 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This seminar, taken in students¿ final Sexualities, Relationships, and Families winter term, invites students to integrate their knowledge in the domains of sexualities, relationships, and families and make connections across academic, experiential, and personal learning throughout their undergraduate education. Students will critically reflect on their learning experiences and how they will apply these to their future endeavours. Students will process their learning through a variety of possible methods, such as reflective writing, presentations, and contributions to a capstone class project.",
     prereqs: [
-      { type: "AND", reqs: ["SMF 310"] },
-      { type: "AND", reqs: ["SMF 230"] },
-      { type: "OR", reqs: ["LS 221", "SOC 221", "PSCI 315", "PSYCH 291", "SWREN 251R", "SMF 220"] }
+      { type: "OR", reqs: ["SRF 310", "SMF 310"] },
+      { type: "OR", reqs: ["SRF 230", "SMF 230"] },
+      { type: "OR", reqs: ["LS 221", "SOC 221", "PSCI 315", "PSYCH 291", "SDS 251R", "SWREN 251R", "SRF 220", "SMF 220"] }
     ],
     antireqs: [],
     tags: [],
@@ -50551,9 +50565,10 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Students will develop and write an in-depth study proposal and/or literature review based on empirical research and an extensive reading of a topic in the area of sexualities, relationships, and/or families. Students are generally expected to give a presentation on their project. The project must be approved by the academic supervisor of the course prior to enrolment.",
     prereqs: [
-      { type: "AND", reqs: ["SMF 220"] },
-      { type: "AND", reqs: ["SMF 230"] },
-      { type: "OR", reqs: ["SMF 304", "SMF 305", "SMF 306", "SMF 307", "SMF 365", "SMF 366", "PSYCH 354R"] }
+      { type: "OR", reqs: ["SRF 310", "SMF 310"] },
+      { type: "OR", reqs: ["SRF 220", "SMF 220"] },
+      { type: "OR", reqs: ["SRF 230", "SMF 230"] },
+      { type: "OR", reqs: ["SRF 304", "SMF 304", "SRF 305", "SMF 305", "SRF 306", "SMF 306", "SRF 307", "SMF 307", "SRF 365", "SMF 365", "SRF 366", "SMF 366", "PSYCH 354", "PSYCH 354R"] }
     ],
     antireqs: [],
     tags: [],
@@ -50590,9 +50605,10 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This senior level seminar allows students to further explore, deepen, and integrate their knowledge in the study of sexualities. Students will engage in critical analysis through discussions, presentations, and/or written assignments. Topics reflect current issues from a theoretical and research perspective.",
     prereqs: [
-      { type: "AND", reqs: ["SMF 220"] },
-      { type: "AND", reqs: ["SMF 230"] },
-      { type: "OR", reqs: ["SMF 304", "SMF 305", "SMF 365"] }
+      { type: "OR", reqs: ["SRF 310", "SMF 310"] },
+      { type: "OR", reqs: ["SRF 220", "SMF 220"] },
+      { type: "OR", reqs: ["SRF 230", "SMF 230"] },
+      { type: "OR", reqs: ["SRF 304", "SMF 304", "SRF 305", "SMF 305", "SRF 365", "SMF 365"] }
     ],
     antireqs: [],
     tags: [],
@@ -50605,9 +50621,10 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This senior level seminar allows students to further explore, deepen, and integrate their knowledge in the domains of relationships and families. Students will engage in critical analysis through discussions, presentations, and written assignments. Topics reflect current issues from a theoretical and research perspective.",
     prereqs: [
-      { type: "AND", reqs: ["SMF 220"] },
-      { type: "AND", reqs: ["SMF 230"] },
-      { type: "OR", reqs: ["SMF 306", "SMF 307", "SMF 366", "PSYCH 354R"] }
+      { type: "OR", reqs: ["SRF 310", "SMF 310"] },
+      { type: "OR", reqs: ["SRF 220", "SMF 220"] },
+      { type: "OR", reqs: ["SRF 230", "SMF 230"] },
+      { type: "OR", reqs: ["SRF 306", "SMF 306", "SRF 307", "SMF 307", "SRF 366", "SMF 366", "PSYCH 354", "PSYCH 354R"] }
     ],
     antireqs: [],
     tags: [],
@@ -50620,8 +50637,8 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Under supervision of a faculty member, students normally will review literature, design a study, present a research proposal, analyze data, write a scholarly research paper, and deliver an oral presentation based on the paper (e.g., at the SRF Research Symposium).",
     prereqs: [
-      { type: "OR", reqs: ["LS 221", "SOC 221", "PSCI 315", "PSYCH 291", "SWREN 251R", "SMF 220"] },
-      { type: "AND", reqs: ["SMF 230"] }
+      { type: "OR", reqs: ["LS 221", "SOC 221", "PSCI 315", "PSYCH 291", "SDS 251R", "SWREN 251R", "SRF 220", "SMF 220"] },
+      { type: "OR", reqs: ["SRF 230", "SMF 230"] }
     ],
     antireqs: [],
     tags: [],
@@ -50762,7 +50779,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This is an applications oriented course which prepares the nonmathematical student to use statistical software as a research tool. Topics include aids for statistical analysis and the preparation of documents such as reports and theses. The course provides sufficient background for application to other problems specific to the individual's field.",
     prereqs: [
-      { type: "OR", reqs: ["ECON 221", "ENVS 278", "HLTH 204", "SDS 250R", "KIN 232", "PSCI 314", "PSYCH 292", "REC 371", "LS 280"] }
+      { type: "OR", reqs: ["ECON 221", "ENVS 278", "HLTH 204", "SDS 250R", "KIN 232", "PSCI 314", "PSYCH 292", "REC 371", "SOC 280", "LS 280"] }
     ],
     antireqs: ["STAT 331", "STAT 371"],
     tags: [],
@@ -51894,7 +51911,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Algorithms and data structures emphasizes the following topics: structured software design, data structures, abstract data types, recursive algorithms, algorithm analysis and design, sorting and searching, hashing, problem-solving strategies and NP-completeness.",
     prereqs: [],
-    antireqs: ["BME 122", "CS 240E", "ECE 250", "MTE 140"],
+    antireqs: ["BME 122", "CS 240", "CS 240E", "ECE 250", "MTE 140"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -52107,7 +52124,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Software requirements specification; software architecture; design patterns; software testing and quality assurance; software maintenance; design of efficient algorithms and methods for their analysis, mathematical algorithms, string processing algorithms, geometrical algorithms, exhaustive search and traversal techniques, introduction to lower bound theory and NP-completeness. Case studies and engineering examples.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["BME 122"] }, { type: "AND", reqs: ["CS 240E"] }, { type: "AND", reqs: ["ECE 250"] }, { type: "AND", reqs: ["MTE 140"] }, { type: "AND", reqs: ["SYDE 223"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["BME 122"] }, { type: "OR", reqs: ["CS 240", "CS 240E"] }, { type: "AND", reqs: ["ECE 250"] }, { type: "AND", reqs: ["MTE 140"] }, { type: "AND", reqs: ["SYDE 223"] }] }
     ],
     antireqs: ["MSE 342"],
     tags: [],
@@ -53194,7 +53211,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines how religion has been a central concern and inspiration for filmmakers and how popular films have informed and shaped our understanding of religion.",
     prereqs: [],
-    antireqs: ["FINE 270", "RS 270R"],
+    antireqs: ["FINE 270", "RCS 270R", "RS 270R"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
