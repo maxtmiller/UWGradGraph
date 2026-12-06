@@ -1,6 +1,6 @@
 // AUTO-GENERATED — do not edit by hand.
 // Run `npm run refresh-courses` to update.
-// Last refreshed: 2026-09-09
+// Last refreshed: 2026-12-06
 
 export const FRENCH_PLAN = {
   "1A": ["FR 192A"],
