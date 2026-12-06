@@ -45,8 +45,6 @@ jobs:
       - name: Build
         if: steps.changes.outputs.changed == 'true'
         run: npm run build
-        env:
-          OPENAI_API_KEY: placeholder
 
       - name: Open pull request
         if: steps.changes.outputs.changed == 'true'

@@ -1,12 +1,9 @@
 import OpenAI from "openai";
 import { NextRequest } from "next/server";
 
-// Initialize OpenAI client
-const openai = new OpenAI({
-  apiKey: process.env.OPENAI_API_KEY,
-});
-
 export async function POST(req: NextRequest) {
+  // Created per request so builds work without the key.
+  const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
   const { messages, context } = await req.json();
 
   const systemPrompt = `
