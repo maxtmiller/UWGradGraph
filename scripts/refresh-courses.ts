@@ -20,6 +20,7 @@
 import 'dotenv/config';
 import * as fs   from "fs";
 import * as path from "path";
+import { PREREQS_OVERRIDE } from "../data/overrides/prereqs";
 import { UNITS_OVERRIDE } from "../data/overrides/units";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1360,7 +1361,7 @@ async function main() {
 
       const req      = course.requirementsDescription ?? "";
       const sections = splitSections(req);
-      const prereqs  = combinePrereqsAndCoreqs(
+      const prereqs  = PREREQS_OVERRIDE[code] ?? combinePrereqsAndCoreqs(
         parsePrereqs(sections.prereq ?? ""),
         parsePrereqs(sections.coreq ?? ""),
       );
