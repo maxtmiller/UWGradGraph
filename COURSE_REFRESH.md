@@ -138,6 +138,7 @@ Notes:
 - The script only keeps 100- to 400-level courses in this phase.
 - It skips transfer-credit courses.
 - It infers units from catalog number suffixes unless there is an override in `data/overrides/units.ts`.
+- A few courses have wording the parser can't read. Their prerequisites are set by hand in `data/overrides/prereqs.ts`, so check them when the calendar year changes.
 - If `UW_API_KEY` is missing or invalid, this phase will fail.
 
 ### Phase 2: Program scaffold
