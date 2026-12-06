@@ -382,10 +382,16 @@ function parseChunk(chunk: string): Requisite | null {
 
   const oneOfMatch = cleaned.match(/^(?:any\s+)?one\s+of\s+(.+)$/i);
   if (oneOfMatch) {
-    const codes = codesFromText(oneOfMatch[1]);
-    if (codes.length === 0) return null;
-    if (codes.length === 1) return { type: "AND", reqs: [codes[0]] };
-    return { type: "OR", reqs: codes };
+    // "One of A, B and C, D" means one of A, B plus one of C, D. "with" only introduces grades here,
+    // and an added group ending in "or Level at least 3A" can be met without any of its courses.
+    const groups = splitTopLevel(oneOfMatch[1].replace(/\bwith\b/gi, ""), "and")
+      .filter((group, i) => i === 0 || !/\bor\s+level\s+at\s+least/i.test(group))
+      .map(codesFromText)
+      .filter(codes => codes.length > 0)
+      .map((codes): Requisite => ({ type: codes.length === 1 ? "AND" : "OR", reqs: codes }));
+    if (groups.length === 0) return null;
+    if (groups.length === 1) return groups[0];
+    return { type: "AND", reqs: groups };
   }
 
   const andParts = splitTopLevel(cleaned, "and");
@@ -1360,7 +1366,7 @@ async function main() {
         parsePrereqs(sections.prereq ?? ""),
         parsePrereqs(sections.coreq ?? ""),
       );
-      const antireqs = parseAntireqs(sections.antireq ?? "");
+      const antireqs = parseAntireqs(sections.antireq ?? "").filter(c => c !== code);
       const { majors, exclMajors } = parseMajorRestrictions(sections);
       const offered  = offeredByCode.get(code);
       const offArr   = offered ? (["F","W","S"] as const).filter(s => offered.has(s)) : undefined;
