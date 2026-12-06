@@ -1,6 +1,6 @@
 // AUTO-GENERATED — do not edit by hand.
 // Run `npm run refresh-courses` to update.
-// Last refreshed: 2026-09-09
+// Last refreshed: 2026-12-06
 
 import type { CourseMap } from "@/types";
 
@@ -2325,7 +2325,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "Phase space symplectic formulation of quantum mechanics. From classical theory to quantum theory: the quantization map and its issues. The Wigner function. Gaussian quantum mechanics. Notions of quantum information in infinite dimensional quantum systems. Theory of correlations and entanglement. Entanglement measures. Exploration of current research directions in quantum information.",
     prereqs: [
-      { type: "OR", reqs: ["AMATH 473", "PHYS 454"] }
+      { type: "AND", reqs: ["AMATH 473"] }
     ],
     antireqs: ["PHYS 484"],
     tags: [],
@@ -5098,9 +5098,9 @@ export const RAW_COURSES: RawCourse[] = [
     code: "BIOL 352",
     title: "Populations and Communities",
     units: 0.5,
-    description: "Students will study the dynamics of interactions within and among species. The course explores key population and community topics such as population growth, predator-prey, competitive, and mutualistic interactions, ecological networks, food webs, species coexistence, community assembly, and ecological succession.¿",
+    description: "Students will study the dynamics of interactions within and among species. The course explores key population and community topics such as population growth, predator-prey, competitive, and mutualistic interactions, ecological networks, food webs, species coexistence, community assembly, and ecological succession.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["BIOL 150"] }, { type: "AND", reqs: ["BIOL 251"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["BIOL 150"] }, { type: "AND", reqs: ["BIOL 251"] }] }
     ],
     antireqs: ["BIOL 456"],
     tags: [],
@@ -8445,7 +8445,7 @@ export const RAW_COURSES: RawCourse[] = [
     code: "BUS 486W",
     title: "Data Analytics and Accounting Information Systems (WLU)",
     units: 0.5,
-    description: "aught at Wilfrid Laurier University. Refer to WLU Undergraduate Calendar for course description.",
+    description: "Taught at Wilfrid Laurier University. Refer to WLU Undergraduate Calendar for course description.",
     prereqs: [
       { type: "AND", reqs: ["BUS 387W"] },
       { type: "AND", reqs: ["BUS 477W"] }
@@ -9410,14 +9410,14 @@ export const RAW_COURSES: RawCourse[] = [
   },
   {
     code: "CHE 425",
-    title: "Design of Experiments for Process Improvement",
+    title: "Strategies for Process Improvement and Product Development",
     units: 0.5,
-    description: "A course in practical statistics at a level one step beyond a typical introductory course. Material includes regression analysis for linear and nonlinear models, analysis of variance, statistical inference, single and multiple comparisons, blocking (variance reduction techniques) and design of experiments including single factor designs, multifactor designs, fractional factorials and screening designs, and an introduction to response surface methods. Applications to process improvement, product development, and research problems will be explored. Use of statistical analysis software to apply these techniques throughout the course.",
+    description: "A course in practical statistics at a level one step beyond an elementary course. Material includes regression analysis for linear and nonlinear models, analysis of variance, statistical inference, single and multiple comparisons, and an introduction to the design of experiments including single factor designs, multifactor designs, response surface methods, d-optimality (with empirical and mechanistic models), and the analysis of undesigned data. Applications to process improvement, product development, and research problems will be explored. Use of statistical analysis software to apply these techniques.",
     prereqs: [],
     antireqs: [],
     tags: [],
     majors: ["any"],
-    offered: ["F", "W", "S"]
+    offered: ["W", "S"]
   },
   {
     code: "CHE 450",
@@ -10687,7 +10687,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "In this seminar students work on an interdisciplinary term-long knowledge mobilization project under the direction of a faculty member. The seminar aims to help students to integrate their knowledge of cultural identities with personal and/or professional interests.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["CI 100"] }, { type: "OR", reqs: ["CI 200", "GER 200"] }] }
+      { type: "OR", reqs: [{ type: "AND", reqs: ["CI 100"] }, { type: "AND", reqs: ["CI 200"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -16373,7 +16373,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "OR", reqs: ["BME 122", "CS 240", "ECE 250", "MSE 240", "MTE 140", "SYDE 223"] }
     ],
-    antireqs: ["CS 486", "SYDE 552"],
+    antireqs: ["BME 522", "SYDE 522", "CS 486", "MSE 446"],
     tags: [],
     majors: ["any"],
     offered: ["F", "W", "S"]
@@ -16697,9 +16697,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course offers an overview of the enormous differences in living standards across countries and over time, and it considers how these can be traced to differences in economic productivity, investment, population, natural resources, government, inequality, and culture.",
     prereqs: [
-      { type: "OR", reqs: ["ECON 100", "COMM 103"] },
-      { type: "OR", reqs: ["ECON 101", "ECON 120W", "MSE 263"] },
-      { type: "OR", reqs: ["ECON 102", "ECON 140W"] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["ECON 100", "COMM 103"] }, { type: "OR", reqs: ["ECON 101", "ECON 120W", "MSE 263", "ECON 102", "ECON 140W"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -16751,9 +16749,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course explores international trade in goods and services, as well as the international exchange of financial assets. Economic theories will be examined, which help explain how international transactions affect the world's economies. Topics include the theory of comparative advantage and the gains from trade, tariff theory, concepts and measurement of balance of payments, exchange rate systems, and the international monetary system.",
     prereqs: [
-      { type: "OR", reqs: ["ECON 100", "COMM 103"] },
-      { type: "OR", reqs: ["ECON 101", "ECON 120W", "MSE 263"] },
-      { type: "OR", reqs: ["ECON 102", "ECON 140W"] }
+      { type: "OR", reqs: [{ type: "OR", reqs: ["ECON 100", "COMM 103"] }, { type: "OR", reqs: ["ECON 101", "ECON 120W", "MSE 263", "ECON 102", "ECON 140W"] }] }
     ],
     antireqs: [],
     tags: [],
@@ -20650,7 +20646,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines the ways in which communities and societies at various scales ¿ from the local, through the provincial, to the national, and then the global ¿ are driving energy transitions and advancing energy sustainability outcomes through various governance arrangements. Focusing upon energy as socio-technical systems, investigating multiple actors (governments, utilities, businesses, civil society, etc.), this course both analyzes current governance arrangements and identifies and evaluates alternatives going forward.",
     prereqs: [
-      { type: "OR", reqs: ["ENBUS 202", "ERS 201", "GEOG 207", "PLAN 246"] }
+      { type: "OR", reqs: ["ENBUS 202", "ERS 201", "GEOG 207", "SCI 205", "PLAN 246"] }
     ],
     antireqs: ["ENVS 474"],
     tags: [],
@@ -23249,7 +23245,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The development, implementation, and presentation of a response to a set of GIS related project requirements is the focus of this course. Students work in small teams to enhance and develop their abilities to work with GIS and related spatial technologies and analytical methods in an advanced project setting. The nature of the project requirements and themes varies with faculty and student strengths and interests. Projects may emphasize development of software applications, use of programming, or advanced GIS analysis methods, and draw from theme areas such as environment studies and management, human and physical geography, or planning.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["PLAN 387"] }, { type: "AND", reqs: ["PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["GEOG 387"] }, { type: "AND", reqs: ["PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
     ],
     antireqs: ["GEOG 481"],
     tags: [],
@@ -26735,7 +26731,7 @@ export const RAW_COURSES: RawCourse[] = [
     antireqs: [],
     tags: [],
     majors: ["any"],
-    offered: ["W", "S"]
+    offered: ["F", "W", "S"]
   },
   {
     code: "HIST 225",
@@ -41795,7 +41791,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "The development, implementation, and presentation of a response to a set of GIS related project requirements is the focus of this course. Students work in small teams to enhance and develop their abilities to work with GIS and related spatial technologies and analytical methods in an advanced project setting. The nature of the project requirements and themes varies with faculty and student strengths and interests. Projects may emphasize development of software applications, use of programming, or advanced GIS analysis methods, and draw from theme areas such as environment studies and management, human and physical geography, or planning.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["PLAN 387"] }, { type: "AND", reqs: ["PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
+      { type: "AND", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["GEOG 387"] }, { type: "AND", reqs: ["PLAN 381"] }] }, { type: "AND", reqs: ["ENVS 278"] }] }
     ],
     antireqs: ["GEOG 481"],
     tags: [],
@@ -52508,7 +52504,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course offers a broad exploration of theatre and performance practices across time and cultures, examining the evolution of major genres, styles, and traditions with contextual emphasis on Western theatrical developments. From ancient rituals to contemporary expressions, students will investigate how diverse performance forms emerge from and respond to their historical, social, and cultural environments. The course balances the study of significant theatrical movements, texts, and artists with critical approaches to historical research and interpretation. By engaging with influential works and scholarly perspectives, students will develop a nuanced understanding of how performance has been created, documented, and reimagined throughout history, while considering the complex relationship between theatrical traditions and the societies that produce them.",
     prereqs: [],
-    antireqs: ["THPERF 371"],
+    antireqs: ["THPERF 271"],
     tags: [],
     majors: ["any"],
     offered: ["F"]
