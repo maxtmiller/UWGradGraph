@@ -2041,7 +2041,10 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "First order ordinary differential equations. Applications to continuous compounding and the dynamics of supply and demand. Higher order linear ordinary differential equations. Systems of linear ordinary differential equations. Introduction to linear partial differential equations. The Fourier Transform and the diffusion equation. Discussion of the Black-Scholes partial differential equations, and solutions thereof.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "OR", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["MATH 106", "MATH 136", "MATH 146"] }, { type: "AND", reqs: ["MATH 237"] }] }, { type: "AND", reqs: ["MATH 247"] }] }, { type: "OR", reqs: ["AFM 272", "ACTSC 291", "ACTSC 371", "ACTSC 372", "ECON 371", "BUS 393W"] }] }
+      { type: "OR", reqs: ["MATH 106", "MATH 136", "MATH 146"] },
+      { type: "OR", reqs: ["MATH 237", "MATH 247"] },
+      { type: "OR", reqs: ["STAT 230", "STAT 240"] },
+      { type: "OR", reqs: ["AFM 272", "ACTSC 291", "ACTSC 371", "ACTSC 372", "ECON 371", "BUS 393W"] }
     ],
     antireqs: ["AMATH 250", "AMATH 251", "AMATH 353", "CIVE 222", "ENVE 223", "MATH 211", "ECE 205", "MATH 218", "MATH 228", "ME 203", "PHYS 364", "SYDE 211"],
     tags: [],
@@ -6838,7 +6841,7 @@ export const RAW_COURSES: RawCourse[] = [
     prereqs: [
       { type: "AND", reqs: ["BUS 121W"] },
       { type: "OR", reqs: ["AFM 131", "BUS 111W"] },
-      { type: "AND", reqs: ["AFM 101", "BUS 127W", "AFM 102", "BUS 247W", "AFM 123", "BUS 237W"] }
+      { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "OR", reqs: ["AFM 101", "BUS 127W"] }, { type: "OR", reqs: ["AFM 102", "BUS 247W"] }] }, { type: "OR", reqs: ["AFM 123", "BUS 237W"] }] }
     ],
     antireqs: ["ACTSC 371", "ACTSC 372", "AFM 271", "AFM 273", "AFM 274", "AFM 371", "ACTSC 291", "AFM 272", "AFM 275", "AFM 372", "ACTSC 391", "BUS 283W", "BUS 393W", "ECON 371"],
     tags: [],
@@ -12657,7 +12660,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course introduces a theoretical framework for understanding the nature and significance of public communication. Strategies and techniques typically employed in political and commercial contexts are examined.",
     prereqs: [
-      { type: "OR", reqs: [{ type: "AND", reqs: ["COMMST 101"] }, { type: "AND", reqs: [{ type: "AND", reqs: ["COMMST 100"] }, { type: "AND", reqs: ["COMMST 223"] }, { type: "OR", reqs: ["EMLS 101", "EMLS 101R"] }, { type: "OR", reqs: ["EMLS 102", "EMLS 102R"] }, { type: "OR", reqs: ["EMLS 129", "EMLS 129R"] }, { type: "AND", reqs: ["ENGL 109"] }, { type: "AND", reqs: ["ENGL 129R"] }] }] }
+      { type: "OR", reqs: ["COMMST 101", "COMMST 100", "COMMST 223", "EMLS 101", "EMLS 101R", "EMLS 102", "EMLS 102R", "EMLS 129", "EMLS 129R", "ENGL 109", "ENGL 129R"] }
     ],
     antireqs: [],
     tags: [],
@@ -16881,7 +16884,7 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course covers the core topics needed to estimate linear models using ordinary least squares and to interpret estimates for cross-sectional data. Students will learn to interpret the coefficients of linear models for continuous and discrete regressors, to conduct reliable inference for different specifications of the error term, and to determine which model is the most suitable among the class of linear models. Students will be introduced to a statistical software package and will be required to complete regular computer-based assignments throughout the course using economic data.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["AE 224", "AFM 113"] }, { type: "AND", reqs: ["ARTS 280"] }, { type: "AND", reqs: ["BME 213"] }, { type: "AND", reqs: ["CHE 220"] }, { type: "AND", reqs: ["CIVE 224"] }, { type: "AND", reqs: ["ECE 203"] }, { type: "AND", reqs: ["ECON 221"] }, { type: "OR", reqs: ["ENVE 224", "GEOE 224"] }, { type: "OR", reqs: ["LS 280", "SOC 280"] }, { type: "AND", reqs: ["ME 202"] }, { type: "AND", reqs: ["MSE 251"] }, { type: "AND", reqs: ["NE 215"] }, { type: "AND", reqs: ["PSCI 315"] }, { type: "AND", reqs: ["PSYCH 292"] }, { type: "AND", reqs: ["SDS 250R"] }, { type: "AND", reqs: ["SRF 230"] }, { type: "AND", reqs: ["STAT 202"] }, { type: "AND", reqs: ["STAT 206"] }, { type: "AND", reqs: ["STAT 211"] }, { type: "AND", reqs: ["STAT 220"] }, { type: "AND", reqs: ["STAT 230"] }, { type: "AND", reqs: ["STAT 240"] }, { type: "AND", reqs: ["SYDE 212"] }] }
+      { type: "OR", reqs: ["AE 224", "AFM 113", "ARTS 280", "BME 213", "CHE 220", "CIVE 224", "ECE 203", "ECON 221", "ENVE 224", "GEOE 224", "LS 280", "SOC 280", "ME 202", "MSE 251", "NE 215", "PSCI 314", "PSYCH 292", "SDS 250R", "SRF 230", "STAT 202", "STAT 206", "STAT 211", "STAT 220", "STAT 230", "STAT 240", "SYDE 212"] }
     ],
     antireqs: [],
     tags: [],
@@ -28154,7 +28157,8 @@ export const RAW_COURSES: RawCourse[] = [
     units: 0.5,
     description: "This course examines the joint contribution of social processes and neurobiology to the risk for and development of mental health conditions in the modern world. Topics may include the social neurobiology of affective disorders (e.g., anxiety, depression, post-traumatic stress disorder), eating disorders, addictions, and suicide.",
     prereqs: [
-      { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 101"] }, { type: "OR", reqs: [{ type: "AND", reqs: [{ type: "AND", reqs: ["STAT 202"] }, { type: "AND", reqs: ["BIOL 361"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["KIN 232"] }, { type: "AND", reqs: ["KIN 354"] }] }, { type: "AND", reqs: [{ type: "AND", reqs: ["PSYCH 291"] }, { type: "AND", reqs: ["PSYCH 292"] }, { type: "AND", reqs: ["PSYCH 261"] }] }, { type: "OR", reqs: [{ type: "AND", reqs: ["HLTH 204", "HLTH 205"] }, { type: "AND", reqs: ["HLTH 333"] }] }, { type: "AND", reqs: [{ type: "OR", reqs: ["AHS 150", "HEALTH 150"] }, { type: "AND", reqs: ["REC 371"] }] }] }] }
+      { type: "AND", reqs: ["PSYCH 101"] },
+      { type: "OR", reqs: [{ type: "AND", reqs: ["STAT 202", "BIOL 361"] }, { type: "AND", reqs: ["KIN 232", "KIN 354"] }, { type: "AND", reqs: ["PSYCH 261", "PSYCH 291", "PSYCH 292"] }, { type: "AND", reqs: ["HLTH 204", { type: "OR", reqs: ["HLTH 205", "HLTH 333"] }] }, { type: "AND", reqs: [{ type: "OR", reqs: ["AHS 150", "HEALTH 150"] }, "REC 371"] }] }
     ],
     antireqs: ["HLTH 460"],
     tags: [],
