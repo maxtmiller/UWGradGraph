@@ -1,6 +1,6 @@
 // AUTO-GENERATED — do not edit by hand.
 // Run `npm run refresh-courses` to update.
-// Last refreshed: 2026-09-09
+// Last refreshed: 2026-12-06
 
 export const SCIENCE_AND_AVIATION_PLAN = {
   "1A": ["AVIA 100", "PHYS 111", "CHEM 120", "EARTH 121", "EARTH 122", "CHEM 123", "CHEM 120L", "CHEM 123L", "EARTH 121L", "EARTH 122L", "PHYS 111L"],

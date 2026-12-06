@@ -1,6 +1,6 @@
 // AUTO-GENERATED — do not edit by hand.
 // Run `npm run refresh-courses` to update.
-// Last refreshed: 2026-09-09
+// Last refreshed: 2026-12-06
 
 export const MECHATRONICS_ENGINEERING_PLAN = {
   "1A": ["CHE 102", "MATH 115", "MATH 116", "MTE 100", "MTE 121"],
